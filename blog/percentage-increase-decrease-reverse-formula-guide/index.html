@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Percentage Increase, Decrease &amp; Reverse % Guide — CalcSolver</title>
+<meta name="description" content="Master percentage change, stacked retail discounts, pre-tax reverse percentages, and percentage point vs. relative % differences with step-by-step examples on CalcSolver.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://calcsolvernet.github.io/blog/percentage-increase-decrease-reverse-formula-guide/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Percentage Increase, Decrease &amp; Reverse % Guide — CalcSolver">
+<meta property="og:description" content="Stop making the +20% / -20% symmetry mistake. Learn exact percentage change, stacked discount, and reverse pricing math.">
+<meta property="og:url" content="https://calcsolvernet.github.io/blog/percentage-increase-decrease-reverse-formula-guide/">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script>try { if (localStorage.getItem('cs_ui_dark_mode') === '1') document.documentElement.classList.add('dark-theme'); } catch(e) {}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Complete Guide to Percentage Increase, Decrease & Reverse Percentage Math",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "author": { "@type": "Organization", "name": "CalcSolver" },
+  "publisher": { "@type": "Organization", "name": "CalcSolver" },
+  "mainEntityOfPage": "https://calcsolvernet.github.io/blog/percentage-increase-decrease-reverse-formula-guide/"
+}</script>
+</head>
+<body>
+<header class="cs-site-header">
+    <div class="cs-header-inner">
+        <a href="/" class="cs-brand-link"><span class="cs-brand-badge">fx</span><span>CalcSolver</span></a>
+        <nav class="cs-nav" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentages</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fractions</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Primes</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Blog</a>
+            <a href="/about/">About</a>
+            <button type="button" id="csThemeToggle" class="cs-theme-toggle-btn" aria-label="Toggle dark mode">🌙 Dark</button>
+        </nav>
+    </div>
+</header>
+
+<main class="cs-page-wrap">
+    <article class="cs-article-shell">
+        <div class="cs-breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Blog</a> &rsaquo; Percentage Change &amp; Reverse % Guide</div>
+        <span class="cs-eyebrow">Percentages &amp; Retail Math</span>
+        <h1>Complete Guide to Percentage Increase, Decrease &amp; Reverse Percentage Math</h1>
+        <p style="color:#64748b;font-size:0.9rem;">Published December 29, 2026 &middot; 6 min read &middot; CalcSolver Quantitative Desk</p>
+
+        <div class="cs-verdict-banner">
+            <strong>Key Rule:</strong> A percentage never exists in isolation — it always depends on its <strong>denominator base</strong>. Adding 25% and then subtracting 25% leaves you at <strong>93.75%</strong> of the original price, not 100%, because the drop is taken out of a larger 125% base.
+        </div>
+
+        <p>Percentages appear everywhere: salary raises, inflation metrics, retail clearance markdowns, invoice sales tax, and test-score improvements. Yet one specific error accounts for nearly half of everyday spreadsheet and classroom mistakes — treating percentage increases and decreases as symmetric reversals. Whenever you change the baseline, you must update the denominator too.</p>
+
+        <h2>1. The Directional Percentage Change Formula</h2>
+        <div class="cs-formula-banner">Percentage Change = ((New Value &minus; Old Value) / |Old Value|) &times; 100</div>
+        <p>Always place the <strong>starting baseline (Old Value)</strong> in the denominator. Using the absolute value <code>|Old|</code> ensures directional signs stay accurate even if you measure growth out of negative baseline profits.</p>
+        <ul>
+            <li><strong>Worked Increase Example:</strong> Monthly newsletter subscribers climb from <code>2,400</code> to <code>3,120</code>. Subtract: <code>3,120 &minus; 2,400 = +720</code>. Divide by <code>2,400</code> to get <code>0.30</code>, then multiply by 100 = <strong>+30% growth</strong>.</li>
+            <li><strong>Worked Decrease Example:</strong> Cloud hosting costs drop from <code>$160</code> to <code>$112</code>. Subtract: <code>112 &minus; 160 = &minus;48</code>. Divide by <code>160</code> to get <code>&minus;0.30</code> = <strong>&minus;30% reduction</strong>.</li>
+        </ul>
+
+        <h2>2. Why Stacked Discounts ("20% Off + Extra 15% Off") Do Not Equal 35% Off</h2>
+        <p>Retail promotions frequently advertise a storewide discount followed by an extra coupon at checkout. Instead of adding 20% + 15% = 35%, you must multiply the <strong>remaining payment fractions</strong>:</p>
+        <p>Suppose a jacket lists for <code>$200</code> with 20% off plus an extra 15% off the reduced price:</p>
+        <ol>
+            <li>After the first 20% markdown, you pay 80%: <code>$200 &times; 0.80 = $160</code>.</li>
+            <li>The extra 15% coupon applies to <code>$160</code> (not $200), so you pay 85% of $160: <code>$160 &times; 0.85 = $136</code>.</li>
+            <li>Total effective savings = <code>$64 / $200 = 32%</code>, which is less than 35% because <code>0.80 &times; 0.85 = 0.68</code> (1 &minus; 0.68 = 32%).</li>
+        </ol>
+
+        <h2>3. Reverse Percentage: Recovering Original Pre-Tax or Pre-Sale Prices</h2>
+        <p>Imagine a receipt reads <code>$141.60</code> total including <code>18%</code> sales tax, or <code>$68</code> paid after a <code>15%</code> discount. Many shoppers mistakenly compute 18% of $141.60 and subtract it — producing <code>$116.11</code>, which is wrong because tax was originally calculated on the lower pre-tax price, not the final total.</p>
+        <div class="cs-table-wrap">
+            <table class="cs-data-table">
+                <thead>
+                    <tr>
+                        <th>Scenario</th>
+                        <th>Wrong Shortcut</th>
+                        <th>Exact Reverse Formula</th>
+                        <th>Verified Output</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>$141.60 includes 18% tax</strong></td>
+                        <td>141.60 &times; 0.82 = $116.11</td>
+                        <td><code>141.60 / (1 + 0.18)</code></td>
+                        <td><strong>$120.00</strong> pre-tax base</td>
+                    </tr>
+                    <tr>
+                        <td><strong>$68 paid after 15% discount</strong></td>
+                        <td>68 &times; 1.15 = $78.20</td>
+                        <td><code>68 / (1 &minus; 0.15)</code></td>
+                        <td><strong>$80.00</strong> list price</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Salary $66,000 after +10% raise</strong></td>
+                        <td>66,000 &times; 0.90 = $59,400</td>
+                        <td><code>66,000 / 1.10</code></td>
+                        <td><strong>$60,000</strong> prior salary</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2>4. Percentage Points vs. Relative Percentage Change</h2>
+        <p>In finance and polling reports, confusing <strong>percentage points (pp)</strong> with <strong>relative percent change</strong> creates misleading headlines. If a mortgage interest rate rises from <code>4%</code> to <code>6%</code>, it increased by <strong>2 percentage points</strong> (<code>6 &minus; 4 = 2</code>), while in relative percentage terms it surged by <code>(6 &minus; 4) / 4 = +50%</code>. Always specify which unit you mean when writing reports.</p>
+
+        <h2>5. Edge Cases &amp; Quick Checklist</h2>
+        <ul>
+            <li><strong>Zero Old Value:</strong> You cannot compute relative percentage change from an initial value of <code>0</code> because dividing by zero is undefined; report the absolute dollar or unit change instead.</li>
+            <li><strong>Symmetric Comparison:</strong> If neither figure is an earlier baseline (for example comparing Store A's $45 item to Store B's $55 item), use <em>percent difference</em> with their average <code>$50</code> in the denominator rather than directional change.</li>
+        </ul>
+
+        <div class="cs-related-bar">
+            <a href="/percentage-change-discount-calculator/">Open Interactive Percentage &amp; Reverse % Calculator &rarr;</a>
+            <a href="/fraction-decimal-ratio-calculator/">Convert Fractions &amp; Percentages</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted Score &amp; GPA Tool</a>
+            <a href="https://calcsolver.live/">Explore Margin &amp; Profit Tools on CalcSolver.live</a>
+        </div>
+    </article>
+</main>
+
+<footer class="cs-footer">
+    <div class="cs-footer-inner">
+        <div class="cs-footer-links">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentage Solver</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fraction &amp; Ratio</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics Lab</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Prime Factors</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Study Blog</a>
+            <a href="/about/">About</a>
+        </div>
+        <div class="cs-footer-copy">&copy; 2026 CalcSolver &middot; Explore all 46 calculators at <a href="https://calcsolver.live/">calcsolver.live</a>.</div>
+    </div>
+</footer>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var btn = document.getElementById('csThemeToggle');
+    if (btn) {
+        btn.addEventListener('click', function() {
+            var isDark = document.documentElement.classList.toggle('dark-theme');
+            btn.textContent = isDark ? '☀️ Light' : '🌙 Dark';
+            try { localStorage.setItem('cs_ui_dark_mode', isDark ? '1' : '0'); } catch(e) {}
+        });
+        if (document.documentElement.classList.contains('dark-theme')) btn.textContent = '☀️ Light';
+    }
+});
+</script>
+</body>
+</html>

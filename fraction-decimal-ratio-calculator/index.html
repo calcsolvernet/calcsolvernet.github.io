@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fraction Arithmetic, Simplifier, Decimal &amp; Ratio Calculator — CalcSolver</title>
+<meta name="description" content="Add, subtract, multiply, divide, and simplify fractions to lowest terms using GCD, convert fractions to decimals, and solve A:B = C:x ratios on CalcSolver.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://calcsolvernet.github.io/fraction-decimal-ratio-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fraction Arithmetic, Simplifier, Decimal &amp; Ratio Calculator — CalcSolver">
+<meta property="og:description" content="Exact fraction calculator, GCD reducer, decimal converter, and cross-multiplication ratio solver.">
+<meta property="og:url" content="https://calcsolvernet.github.io/fraction-decimal-ratio-calculator/">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script>try { if (localStorage.getItem('cs_ui_dark_mode') === '1') document.documentElement.classList.add('dark-theme'); } catch(e) {}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "CalcSolver Fraction, Decimal & Ratio Solver",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "All",
+  "url": "https://calcsolvernet.github.io/fraction-decimal-ratio-calculator/",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}</script>
+</head>
+<body>
+<header class="cs-site-header">
+    <div class="cs-header-inner">
+        <a href="/" class="cs-brand-link"><span class="cs-brand-badge">fx</span><span>CalcSolver</span></a>
+        <nav class="cs-nav" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentages</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fractions</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Primes</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Blog</a>
+            <a href="/about/">About</a>
+            <button type="button" id="csThemeToggle" class="cs-theme-toggle-btn" aria-label="Toggle dark mode">🌙 Dark</button>
+        </nav>
+    </div>
+</header>
+
+<main class="cs-page-wrap">
+    <section class="cs-tool-page-hero">
+        <div class="cs-breadcrumb"><a href="/">Home</a> &rsaquo; Fraction &amp; Ratio Calculator</div>
+        <span class="cs-eyebrow">Fractions, Decimals &amp; Proportions</span>
+        <h1>Fraction Arithmetic, Simplifier, Decimal &amp; Ratio Solver</h1>
+        <p>Perform exact arithmetic on two fractions (a/b and c/d), reduce results using the greatest common divisor (GCD), view mixed-number and decimal equivalents, and solve cross-multiplied proportions.</p>
+    </section>
+
+    <div class="cs-tool-card-shell">
+        <div class="cs-form-grid">
+            <div class="cs-field">
+                <label for="frN1">First Numerator (a)</label>
+                <input id="frN1" type="number" step="1" value="3">
+            </div>
+            <div class="cs-field">
+                <label for="frD1">First Denominator (b)</label>
+                <input id="frD1" type="number" step="1" value="4">
+            </div>
+            <div class="cs-field">
+                <label for="frOp">Operation</label>
+                <select id="frOp">
+                    <option value="add">Add (+)</option>
+                    <option value="sub">Subtract (&minus;)</option>
+                    <option value="mul">Multiply (&times;)</option>
+                    <option value="div">Divide (&divide;)</option>
+                    <option value="ratio">Solve Ratio a : b = c : x (find x)</option>
+                </select>
+            </div>
+            <div class="cs-field">
+                <label for="frN2">Second Numerator (c)</label>
+                <input id="frN2" type="number" step="1" value="5">
+            </div>
+            <div class="cs-field">
+                <label for="frD2">Second Denominator (d)</label>
+                <input id="frD2" type="number" step="1" value="6">
+            </div>
+        </div>
+        <div class="cs-btn-row">
+            <button type="button" class="cs-btn-calc" id="frSolveBtn">Solve Fraction / Ratio</button>
+            <button type="button" class="cs-btn-sec" id="frResetBtn">Reset Sample</button>
+        </div>
+
+        <div id="frOutput" class="cs-result-panel" aria-live="polite">
+            <div id="frMain" style="font-size:1.25rem;font-weight:800;"></div>
+            <div id="frSub" style="margin-top:0.35rem;color:#065f46;font-weight:600;"></div>
+            <ul id="frSteps" class="cs-steps-list"></ul>
+        </div>
+    </div>
+
+    <div class="cs-article-box" style="margin-top:1.75rem;">
+        <h2>Exact Fraction Rules &amp; Ratio Scaling</h2>
+        <p><strong>Adding &amp; Subtracting Fractions:</strong> Find a common denominator using <code>b &times; d</code> (or <code>LCM(b, d)</code>), compute <code>(a &times; d &plusmn; c &times; b) / (b &times; d)</code>, and then divide numerator and denominator by their Greatest Common Divisor to reach simplest reduced form.</p>
+        <p><strong>Dividing Fractions (Keep-Change-Flip):</strong> Dividing by <code>c/d</code> equals multiplying by its reciprocal <code>d/c</code>: <code>(a/b) &divide; (c/d) = (a &times; d) / (b &times; c)</code> (provided <code>c &ne; 0</code>).</p>
+        <p><strong>Proportion Cross-Multiplication:</strong> In <code>a : b = c : x</code>, cross-multiplying gives <code>a &middot; x = b &middot; c</code>, so <code>x = (b &times; c) / a</code>.</p>
+        <div class="cs-related-bar">
+            <a href="/blog/fraction-to-decimal-repeating-simplification-guide/">Read Fraction &amp; Repeating Decimal Guide &rarr;</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">Check GCD &amp; LCM Tool</a>
+            <a href="/percentage-change-discount-calculator/">Percentage Change Solver</a>
+            <a href="https://calcsolver.live/">Full Fraction Suite on CalcSolver.live</a>
+        </div>
+    </div>
+</main>
+
+<footer class="cs-footer">
+    <div class="cs-footer-inner">
+        <div class="cs-footer-links">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentage Solver</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fraction &amp; Ratio</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics Lab</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Prime Factors</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Study Blog</a>
+            <a href="/about/">About</a>
+        </div>
+        <div class="cs-footer-copy">&copy; 2026 CalcSolver &middot; Explore all 46 tools at <a href="https://calcsolver.live/">calcsolver.live</a>.</div>
+    </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var btn = document.getElementById('csThemeToggle');
+    if (btn) {
+        btn.addEventListener('click', function() {
+            var isDark = document.documentElement.classList.toggle('dark-theme');
+            btn.textContent = isDark ? '☀️ Light' : '🌙 Dark';
+            try { localStorage.setItem('cs_ui_dark_mode', isDark ? '1' : '0'); } catch(e) {}
+        });
+        if (document.documentElement.classList.contains('dark-theme')) btn.textContent = '☀️ Light';
+    }
+
+    function gcd(x, y) {
+        x = Math.abs(x); y = Math.abs(y);
+        while (y) { var t = y; y = x % y; x = t; }
+        return x || 1;
+    }
+
+    function solveFraction() {
+        var a = parseInt(document.getElementById('frN1').value, 10);
+        var b = parseInt(document.getElementById('frD1').value, 10);
+        var c = parseInt(document.getElementById('frN2').value, 10);
+        var d = parseInt(document.getElementById('frD2').value, 10);
+        var op = document.getElementById('frOp').value;
+        var outBox = document.getElementById('frOutput');
+        var mainEl = document.getElementById('frMain');
+        var subEl = document.getElementById('frSub');
+        var stepsEl = document.getElementById('frSteps');
+        stepsEl.innerHTML = '';
+        outBox.style.display = 'block';
+
+        if (op === 'ratio') {
+            if (isNaN(a) || isNaN(b) || isNaN(c)) {
+                mainEl.textContent = 'Enter integers for a, b, and c (d is ignored for ratio a:b = c:x).';
+                subEl.textContent = '';
+                return;
+            }
+            if (a === 0) {
+                mainEl.textContent = 'Cannot solve ratio when a = 0 (division by zero).';
+                subEl.textContent = '';
+                return;
+            }
+            var rn = b * c;
+            var rd = a;
+            var rg = gcd(rn, rd);
+            var sn = (rd < 0 ? -rn : rn) / rg;
+            var sd = Math.abs(rd) / rg;
+            var xDec = rn / rd;
+            mainEl.textContent = 'x = ' + Number(xDec.toFixed(6)) + '  (Exact fraction: ' + sn + (sd === 1 ? '' : '/' + sd) + ')';
+            subEl.textContent = 'Proportion: ' + a + ' : ' + b + ' = ' + c + ' : ' + Number(xDec.toFixed(4));
+            [
+                'Step 1: Cross-multiply -> ' + a + ' * x = ' + b + ' * ' + c + ' = ' + rn,
+                'Step 2: Divide both sides by ' + a + ' -> x = ' + rn + '/' + rd,
+                'Step 3: Reduce by GCD(' + Math.abs(rn) + ', ' + Math.abs(rd) + ') = ' + rg + ' -> ' + sn + (sd === 1 ? '' : '/' + sd)
+            ].forEach(function(s) {
+                var li = document.createElement('li'); li.textContent = s; stepsEl.appendChild(li);
+            });
+            return;
+        }
+
+        if (isNaN(a) || isNaN(b) || isNaN(c) || isNaN(d)) {
+            mainEl.textContent = 'Please enter valid whole integers for numerators and denominators.';
+            subEl.textContent = '';
+            return;
+        }
+        if (b === 0 || d === 0) {
+            mainEl.textContent = 'Denominator cannot be 0.';
+            subEl.textContent = '';
+            return;
+        }
+        if (op === 'div' && c === 0) {
+            mainEl.textContent = 'Cannot divide by zero (second numerator c = 0).';
+            subEl.textContent = '';
+            return;
+        }
+
+        var num, den;
+        var steps = [];
+        if (op === 'add') {
+            num = a * d + c * b;
+            den = b * d;
+            steps.push('Step 1: Common denominator -> (' + a + '*' + d + ' + ' + c + '*' + b + ') / (' + b + '*' + d + ') = ' + num + '/' + den);
+        } else if (op === 'sub') {
+            num = a * d - c * b;
+            den = b * d;
+            steps.push('Step 1: Common denominator -> (' + a + '*' + d + ' - ' + c + '*' + b + ') / (' + b + '*' + d + ') = ' + num + '/' + den);
+        } else if (op === 'mul') {
+            num = a * c;
+            den = b * d;
+            steps.push('Step 1: Multiply across -> (' + a + '*' + c + ') / (' + b + '*' + d + ') = ' + num + '/' + den);
+        } else {
+            num = a * d;
+            den = b * c;
+            steps.push('Step 1: Invert second fraction & multiply -> (' + a + '/' + b + ') * (' + d + '/' + c + ') = ' + num + '/' + den);
+        }
+
+        var g = gcd(num, den);
+        if (den < 0) { num = -num; den = -den; }
+        var simpN = num / g;
+        var simpD = den / g;
+        var dec = simpN / simpD;
+
+        var mixedStr = '';
+        if (simpD !== 1 && Math.abs(simpN) > simpD) {
+            var whole = simpN < 0 ? -Math.floor(Math.abs(simpN) / simpD) : Math.floor(simpN / simpD);
+            var rem = Math.abs(simpN) % simpD;
+            mixedStr = ' | Mixed: ' + whole + ' ' + rem + '/' + simpD;
+        }
+
+        mainEl.textContent = 'Simplified Result: ' + simpN + (simpD === 1 ? '' : '/' + simpD);
+        subEl.textContent = 'Decimal: ' + Number(dec.toFixed(6)) + ' (' + Number((dec * 100).toFixed(4)) + '%)' + mixedStr;
+        steps.push('Step 2: Divide numerator and denominator by GCD = ' + g + ' -> ' + simpN + (simpD === 1 ? '' : '/' + simpD));
+        steps.push('Step 3: Decimal conversion -> ' + simpN + ' / ' + simpD + ' = ' + Number(dec.toFixed(6)));
+
+        steps.forEach(function(s) {
+            var li = document.createElement('li'); li.textContent = s; stepsEl.appendChild(li);
+        });
+    }
+
+    document.getElementById('frSolveBtn').addEventListener('click', solveFraction);
+    document.getElementById('frOp').addEventListener('change', solveFraction);
+    document.getElementById('frResetBtn').addEventListener('click', function() {
+        document.getElementById('frN1').value = 3;
+        document.getElementById('frD1').value = 4;
+        document.getElementById('frOp').value = 'add';
+        document.getElementById('frN2').value = 5;
+        document.getElementById('frD2').value = 6;
+        solveFraction();
+    });
+    solveFraction();
+});
+</script>
+</body>
+</html>

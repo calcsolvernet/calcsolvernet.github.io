@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page Not Found — CalcSolver</title>
+<meta name="description" content="The requested CalcSolver page could not be found.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script>try { if (localStorage.getItem('cs_ui_dark_mode') === '1') document.documentElement.classList.add('dark-theme'); } catch(e) {}</script>
+</head>
+<body>
+<header class="cs-site-header">
+    <div class="cs-header-inner">
+        <a href="/" class="cs-brand-link"><span class="cs-brand-badge">fx</span><span>CalcSolver</span></a>
+        <nav class="cs-nav" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentages</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fractions</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Primes</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Blog</a>
+            <a href="/about/">About</a>
+            <button type="button" id="csThemeToggle" class="cs-theme-toggle-btn" aria-label="Toggle dark mode">🌙 Dark</button>
+        </nav>
+    </div>
+</header>
+<main class="cs-page-wrap">
+    <section class="cs-tool-page-hero" style="text-align:center;margin:2rem auto;max-width:720px;">
+        <span class="cs-eyebrow">404 — Page Not Found</span>
+        <h1>We could not find that CalcSolver page</h1>
+        <p style="color:#475569;">The link may have moved or been mistyped. Jump back to our scientific calculator or open one of the quantitative solvers below.</p>
+        <div class="cs-btn-row" style="justify-content:center;margin-top:1.4rem;">
+            <a href="/" class="cs-btn-calc" style="text-decoration:none;display:inline-block;">Open Scientific Calculator</a>
+            <a href="/blog/" class="cs-btn-sec" style="text-decoration:none;display:inline-block;">Browse Math Guides</a>
+            <a href="https://calcsolver.live/" class="cs-btn-sec" style="text-decoration:none;display:inline-block;">Visit CalcSolver.live</a>
+        </div>
+    </section>
+</main>
+<footer class="cs-footer">
+    <div class="cs-footer-inner">
+        <div class="cs-footer-links">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentage Solver</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fraction &amp; Ratio</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics Lab</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Prime Factors</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Study Blog</a>
+            <a href="/about/">About</a>
+        </div>
+        <div class="cs-footer-copy">&copy; 2026 CalcSolver &middot; Client-side math solvers linked with <a href="https://calcsolver.live/">calcsolver.live</a>.</div>
+    </div>
+</footer>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var btn = document.getElementById('csThemeToggle');
+    if (btn) {
+        btn.addEventListener('click', function() {
+            var isDark = document.documentElement.classList.toggle('dark-theme');
+            btn.textContent = isDark ? '☀️ Light' : '🌙 Dark';
+            try { localStorage.setItem('cs_ui_dark_mode', isDark ? '1' : '0'); } catch(e) {}
+        });
+        if (document.documentElement.classList.contains('dark-theme')) btn.textContent = '☀️ Light';
+    }
+});
+</script>
+</body>
+</html>

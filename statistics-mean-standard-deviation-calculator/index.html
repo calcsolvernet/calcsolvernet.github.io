@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mean, Median, Mode &amp; Standard Deviation Calculator — CalcSolver</title>
+<meta name="description" content="Analyze any numeric dataset instantly for Mean, Median, Mode, Range, Sample Standard Deviation (s), Population SD (sigma), and Variance on CalcSolver.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://calcsolvernet.github.io/statistics-mean-standard-deviation-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mean, Median, Mode &amp; Standard Deviation Calculator — CalcSolver">
+<meta property="og:description" content="Free client-side descriptive statistics calculator with both sample (n-1) and population (n) variance & standard deviation.">
+<meta property="og:url" content="https://calcsolvernet.github.io/statistics-mean-standard-deviation-calculator/">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script>try { if (localStorage.getItem('cs_ui_dark_mode') === '1') document.documentElement.classList.add('dark-theme'); } catch(e) {}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "CalcSolver Mean, Median & Standard Deviation Calculator",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "All",
+  "url": "https://calcsolvernet.github.io/statistics-mean-standard-deviation-calculator/",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}</script>
+</head>
+<body>
+<header class="cs-site-header">
+    <div class="cs-header-inner">
+        <a href="/" class="cs-brand-link"><span class="cs-brand-badge">fx</span><span>CalcSolver</span></a>
+        <nav class="cs-nav" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentages</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fractions</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Primes</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Blog</a>
+            <a href="/about/">About</a>
+            <button type="button" id="csThemeToggle" class="cs-theme-toggle-btn" aria-label="Toggle dark mode">🌙 Dark</button>
+        </nav>
+    </div>
+</header>
+
+<main class="cs-page-wrap">
+    <section class="cs-tool-page-hero">
+        <div class="cs-breadcrumb"><a href="/">Home</a> &rsaquo; Statistics Calculator</div>
+        <span class="cs-eyebrow">Descriptive Statistics &amp; Data Spread</span>
+        <h1>Mean, Median, Mode &amp; Standard Deviation Calculator</h1>
+        <p>Paste comma-separated or space-separated numbers to compute Count, Sum, Arithmetic Mean, Median, Mode, Range, Sample Standard Deviation (s with n&minus;1), and Population Standard Deviation (&sigma; with n).</p>
+    </section>
+
+    <div class="cs-tool-card-shell">
+        <div class="cs-field">
+            <label for="stInput">Dataset Values (comma, space, or newline separated)</label>
+            <textarea id="stInput" rows="3" style="width:100%;padding:0.75rem;border:1px solid #cbd5e1;border-radius:10px;font-family:monospace;font-size:1rem;">12, 15, 18, 22, 22, 25, 30</textarea>
+        </div>
+        <div class="cs-btn-row">
+            <button type="button" class="cs-btn-calc" id="stSolveBtn">Analyze Dataset</button>
+            <button type="button" class="cs-btn-sec" id="stResetBtn">Reset Sample</button>
+        </div>
+
+        <div id="stOutput" class="cs-result-panel" aria-live="polite">
+            <div id="stMain" style="font-size:1.25rem;font-weight:800;"></div>
+            <div id="stSub" style="margin-top:0.35rem;color:#065f46;font-weight:600;"></div>
+            <ul id="stSteps" class="cs-steps-list"></ul>
+        </div>
+    </div>
+
+    <div class="cs-article-box" style="margin-top:1.75rem;">
+        <h2>Sample vs. Population Standard Deviation (Bessel's Correction)</h2>
+        <p><strong>Sample Standard Deviation (s):</strong> Divides the sum of squared deviations by <code>n &minus; 1</code> instead of <code>n</code>. Use <code>s</code> whenever your numbers represent a sample drawn from a larger population (such as 25 exam scores from a university).</p>
+        <p><strong>Population Standard Deviation (&sigma;):</strong> Divides by <code>n</code> when you have recorded every single member of the entire group (for instance, all 12 months of annual rainfall for one year).</p>
+        <p><strong>Checking the Default Sample Dataset:</strong> For <code>[12, 15, 18, 22, 22, 25, 30]</code>, Sum = <code>144</code>, Mean = <code>20.5714</code>, Median = <code>22</code>, Mode = <code>22</code>, Sum of Squared Deviations = <code>221.7143</code>, Sample Variance = <code>36.9524</code>, and Sample SD <code>s &approx; 6.0788</code>.</p>
+        <div class="cs-related-bar">
+            <a href="/blog/mean-median-mode-standard-deviation-step-by-step/">Read Complete Statistics &amp; SD Guide &rarr;</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted Average / GPA Tool</a>
+            <a href="/percentage-change-discount-calculator/">Percentage Change Solver</a>
+            <a href="https://calcsolver.live/">More Probability &amp; Stats Tools on CalcSolver.live</a>
+        </div>
+    </div>
+</main>
+
+<footer class="cs-footer">
+    <div class="cs-footer-inner">
+        <div class="cs-footer-links">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentage Solver</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fraction &amp; Ratio</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics Lab</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Prime Factors</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Study Blog</a>
+            <a href="/about/">About</a>
+        </div>
+        <div class="cs-footer-copy">&copy; 2026 CalcSolver &middot; Explore all 46 tools at <a href="https://calcsolver.live/">calcsolver.live</a>.</div>
+    </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var btn = document.getElementById('csThemeToggle');
+    if (btn) {
+        btn.addEventListener('click', function() {
+            var isDark = document.documentElement.classList.toggle('dark-theme');
+            btn.textContent = isDark ? '☀️ Light' : '🌙 Dark';
+            try { localStorage.setItem('cs_ui_dark_mode', isDark ? '1' : '0'); } catch(e) {}
+        });
+        if (document.documentElement.classList.contains('dark-theme')) btn.textContent = '☀️ Light';
+    }
+
+    function fmt(n) { return Number(n.toFixed(6)).toString(); }
+
+    function solveStats() {
+        var raw = document.getElementById('stInput').value.trim();
+        var outBox = document.getElementById('stOutput');
+        var mainEl = document.getElementById('stMain');
+        var subEl = document.getElementById('stSub');
+        var stepsEl = document.getElementById('stSteps');
+        stepsEl.innerHTML = '';
+        outBox.style.display = 'block';
+
+        if (!raw) {
+            mainEl.textContent = 'Enter at least one number separated by commas or spaces.';
+            subEl.textContent = '';
+            return;
+        }
+        var tokens = raw.split(/[\s,;]+/).filter(Boolean);
+        var nums = [];
+        for (var i = 0; i < tokens.length; i++) {
+            var val = Number(tokens[i]);
+            if (!isFinite(val)) {
+                mainEl.textContent = 'Invalid token detected: "' + tokens[i] + '". Enter numbers only.';
+                subEl.textContent = '';
+                return;
+            }
+            nums.push(val);
+        }
+
+        var n = nums.length;
+        var sorted = nums.slice().sort(function(a, b) { return a - b; });
+        var sum = nums.reduce(function(acc, v) { return acc + v; }, 0);
+        var mean = sum / n;
+        var median = (n % 2 === 1) ? sorted[(n - 1) / 2] : (sorted[n / 2 - 1] + sorted[n / 2]) / 2;
+        var range = sorted[n - 1] - sorted[0];
+
+        var freq = {};
+        var maxFreq = 0;
+        nums.forEach(function(v) {
+            freq[v] = (freq[v] || 0) + 1;
+            if (freq[v] > maxFreq) maxFreq = freq[v];
+        });
+        var modes = Object.keys(freq).filter(function(k) { return freq[k] === maxFreq; });
+        var modeText = (maxFreq === 1) ? 'No mode (all unique)' : modes.join(', ') + ' (freq ' + maxFreq + ')';
+
+        var ss = nums.reduce(function(acc, v) { return acc + Math.pow(v - mean, 2); }, 0);
+        var popVar = ss / n;
+        var popSd = Math.sqrt(popVar);
+        var sampVar = n > 1 ? ss / (n - 1) : NaN;
+        var sampSd = n > 1 ? Math.sqrt(sampVar) : NaN;
+
+        mainEl.textContent = 'Mean = ' + fmt(mean) + ' | Median = ' + fmt(median) + ' | Sample SD (s) = ' + (n > 1 ? fmt(sampSd) : 'Need n >= 2');
+        subEl.textContent = 'Population SD (sigma) = ' + fmt(popSd) + ' | Mode = ' + modeText + ' | Range = ' + fmt(range);
+
+        [
+            'Count (n) = ' + n + ', Sum = ' + fmt(sum) + ', Min = ' + sorted[0] + ', Max = ' + sorted[n - 1],
+            'Sorted Data: [' + sorted.join(', ') + ']',
+            'Sum of Squared Deviations sum(x - mean)^2 = ' + fmt(ss),
+            'Population Variance (sigma^2) = ' + fmt(popVar) + ' | Population SD (sigma) = ' + fmt(popSd),
+            n > 1 ? ('Sample Variance (s^2) = ' + fmt(sampVar) + ' | Sample SD (s) = ' + fmt(sampSd)) : 'Sample Variance & Sample SD require at least 2 data points (n - 1 > 0).'
+        ].forEach(function(s) {
+            var li = document.createElement('li'); li.textContent = s; stepsEl.appendChild(li);
+        });
+    }
+
+    document.getElementById('stSolveBtn').addEventListener('click', solveStats);
+    document.getElementById('stResetBtn').addEventListener('click', function() {
+        document.getElementById('stInput').value = '12, 15, 18, 22, 22, 25, 30';
+        solveStats();
+    });
+    solveStats();
+});
+</script>
+</body>
+</html>

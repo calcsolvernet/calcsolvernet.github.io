@@ -1,0 +1,21 @@
+{
+  "name": "CalcSolver — Percentages, Fractions, Statistics & Math Suite",
+  "short_name": "CalcSolver",
+  "description": "Free client-side scientific calculator, percentage solver, fraction reducer, standard deviation tool, GCD/LCM prime analyzer, and weighted GPA calculator.",
+  "start_url": "/?source=pwa",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#10B981",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

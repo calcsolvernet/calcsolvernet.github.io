@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Percentage Change, Discount &amp; Reverse % Calculator — CalcSolver</title>
+<meta name="description" content="Calculate percentage increase, percentage decrease, retail discount price, X% of Y, and reverse original price before discount or tax with step-by-step formulas on CalcSolver.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://calcsolvernet.github.io/percentage-change-discount-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Percentage Change, Discount &amp; Reverse % Calculator — CalcSolver">
+<meta property="og:description" content="Instant percentage change, discount, and reverse percentage calculator with exact formulas and step-by-step solutions.">
+<meta property="og:url" content="https://calcsolvernet.github.io/percentage-change-discount-calculator/">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script>try { if (localStorage.getItem('cs_ui_dark_mode') === '1') document.documentElement.classList.add('dark-theme'); } catch(e) {}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "CalcSolver Percentage Change & Discount Calculator",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "All",
+  "url": "https://calcsolvernet.github.io/percentage-change-discount-calculator/",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}</script>
+</head>
+<body>
+<header class="cs-site-header">
+    <div class="cs-header-inner">
+        <a href="/" class="cs-brand-link"><span class="cs-brand-badge">fx</span><span>CalcSolver</span></a>
+        <nav class="cs-nav" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentages</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fractions</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Primes</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Blog</a>
+            <a href="/about/">About</a>
+            <button type="button" id="csThemeToggle" class="cs-theme-toggle-btn" aria-label="Toggle dark mode">🌙 Dark</button>
+        </nav>
+    </div>
+</header>
+
+<main class="cs-page-wrap">
+    <section class="cs-tool-page-hero">
+        <div class="cs-breadcrumb"><a href="/">Home</a> &rsaquo; Percentage Change &amp; Discount Calculator</div>
+        <span class="cs-eyebrow">Percentages &amp; Everyday Pricing</span>
+        <h1>Percentage Change, Discount &amp; Reverse % Calculator</h1>
+        <p>Compute percentage increase or decrease between two values, find X% of Y, work out final sale price after a discount, or reverse-calculate the original pre-tax / pre-discount total in seconds.</p>
+    </section>
+
+    <div class="cs-tool-card-shell">
+        <div class="cs-form-grid">
+            <div class="cs-field">
+                <label for="pctMode">Calculation Mode</label>
+                <select id="pctMode">
+                    <option value="change">Percentage Increase / Decrease (Old &rarr; New)</option>
+                    <option value="percentOf">Find X% of Value Y</option>
+                    <option value="discount">Sale Price After X% Discount on Price Y</option>
+                    <option value="reverseDiscount">Reverse %: Original Price Before X% Discount</option>
+                    <option value="reverseMarkup">Reverse %: Base Value Before X% Tax / Markup</option>
+                </select>
+            </div>
+            <div class="cs-field">
+                <label id="pctALabel" for="pctA">Initial Value (Old)</label>
+                <input id="pctA" type="number" step="any" value="120" placeholder="e.g. 120">
+            </div>
+            <div class="cs-field">
+                <label id="pctBLabel" for="pctB">Final Value (New)</label>
+                <input id="pctB" type="number" step="any" value="150" placeholder="e.g. 150">
+            </div>
+        </div>
+        <div class="cs-btn-row">
+            <button type="button" class="cs-btn-calc" id="pctSolveBtn">Calculate Percentage</button>
+            <button type="button" class="cs-btn-sec" id="pctResetBtn">Reset Sample</button>
+        </div>
+
+        <div id="pctOutput" class="cs-result-panel" aria-live="polite">
+            <div id="pctMain" style="font-size:1.25rem;font-weight:800;"></div>
+            <div id="pctSub" style="margin-top:0.35rem;color:#065f46;font-weight:600;"></div>
+            <ul id="pctSteps" class="cs-steps-list"></ul>
+        </div>
+    </div>
+
+    <div class="cs-article-box" style="margin-top:1.75rem;">
+        <h2>Formulas, Real-World Uses &amp; Common Traps</h2>
+        <p><strong>1. Percentage Change Formula:</strong> <code>% Change = ((New &minus; Old) / |Old|) &times; 100</code>. If the result is positive, the quantity grew; if negative, it fell. For instance, moving from 120 to 150 gives <code>(30 / 120) &times; 100 = +25%</code>.</p>
+        <p><strong>2. Reverse Percentage Trap:</strong> Adding 20% and then subtracting 20% never returns to the start! Suppose a $100 item increases by 20% to $120, and is later discounted by 20%: you get <code>$120 &times; 0.80 = $96</code>, not $100. Use <strong>Reverse %</strong> mode above to divide by <code>(1 &minus; r)</code> or <code>(1 + r)</code> instead of subtracting the final percentage.</p>
+        <p><strong>3. Percent Difference vs. Percent Change:</strong> Percentage change always measures directional growth from an explicit <em>Old</em> baseline, whereas percent difference compares two peer values symmetrically using their average as denominator.</p>
+        <div class="cs-related-bar">
+            <a href="/blog/percentage-increase-decrease-reverse-formula-guide/">Read Full Percentage &amp; Reverse % Guide &rarr;</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Try Weighted Grade Calculator</a>
+            <a href="/fraction-decimal-ratio-calculator/">Convert % &amp; Fractions</a>
+            <a href="https://calcsolver.live/">More Finance &amp; Percent Tools on CalcSolver.live</a>
+        </div>
+    </div>
+</main>
+
+<footer class="cs-footer">
+    <div class="cs-footer-inner">
+        <div class="cs-footer-links">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentage Solver</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fraction &amp; Ratio</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics Lab</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Prime Factors</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Study Blog</a>
+            <a href="/about/">About</a>
+        </div>
+        <div class="cs-footer-copy">&copy; 2026 CalcSolver &middot; Explore all 46 tools at <a href="https://calcsolver.live/">calcsolver.live</a>.</div>
+    </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var btn = document.getElementById('csThemeToggle');
+    if (btn) {
+        btn.addEventListener('click', function() {
+            var isDark = document.documentElement.classList.toggle('dark-theme');
+            btn.textContent = isDark ? '☀️ Light' : '🌙 Dark';
+            try { localStorage.setItem('cs_ui_dark_mode', isDark ? '1' : '0'); } catch(e) {}
+        });
+        if (document.documentElement.classList.contains('dark-theme')) btn.textContent = '☀️ Light';
+    }
+
+    var modeEl = document.getElementById('pctMode');
+    var aEl = document.getElementById('pctA');
+    var bEl = document.getElementById('pctB');
+    var aLbl = document.getElementById('pctALabel');
+    var bLbl = document.getElementById('pctBLabel');
+    var outBox = document.getElementById('pctOutput');
+    var mainEl = document.getElementById('pctMain');
+    var subEl = document.getElementById('pctSub');
+    var stepsEl = document.getElementById('pctSteps');
+
+    function updateLabels() {
+        var m = modeEl.value;
+        if (m === 'change') {
+            aLbl.textContent = 'Initial Value (Old)';
+            bLbl.textContent = 'Final Value (New)';
+        } else if (m === 'percentOf') {
+            aLbl.textContent = 'Percentage (X %)';
+            bLbl.textContent = 'Base Value (Y)';
+        } else if (m === 'discount') {
+            aLbl.textContent = 'Discount Rate (X %)';
+            bLbl.textContent = 'Original List Price (Y)';
+        } else if (m === 'reverseDiscount') {
+            aLbl.textContent = 'Discount Rate Applied (X %)';
+            bLbl.textContent = 'Final Sale Price Paid';
+        } else {
+            aLbl.textContent = 'Tax / Markup Rate Added (X %)';
+            bLbl.textContent = 'Total Price Including Tax / Markup';
+        }
+    }
+
+    function fmt(n) {
+        if (!isFinite(n)) return 'Undefined';
+        return Number(n.toFixed(6)).toString();
+    }
+
+    function solvePct() {
+        var m = modeEl.value;
+        var a = parseFloat(aEl.value);
+        var b = parseFloat(bEl.value);
+        stepsEl.innerHTML = '';
+        outBox.style.display = 'block';
+
+        if (isNaN(a) || isNaN(b)) {
+            mainEl.textContent = 'Please enter valid numbers in both fields.';
+            subEl.textContent = '';
+            return;
+        }
+
+        var steps = [];
+        if (m === 'change') {
+            if (a === 0) {
+                mainEl.textContent = 'Percentage change is undefined when Initial Value is 0.';
+                subEl.textContent = 'Absolute change = ' + fmt(b - a);
+                return;
+            }
+            var diff = b - a;
+            var pct = (diff / Math.abs(a)) * 100;
+            var dir = diff > 0 ? 'Increase' : (diff < 0 ? 'Decrease' : 'No Change');
+            mainEl.textContent = (pct > 0 ? '+' : '') + fmt(pct) + '% (' + dir + ')';
+            subEl.textContent = 'Absolute difference: ' + (diff > 0 ? '+' : '') + fmt(diff);
+            steps.push('Step 1: Subtract Old from New -> ' + fmt(b) + ' - ' + fmt(a) + ' = ' + fmt(diff));
+            steps.push('Step 2: Divide by |Old| -> ' + fmt(diff) + ' / ' + fmt(Math.abs(a)) + ' = ' + fmt(diff / Math.abs(a)));
+            steps.push('Step 3: Multiply by 100 -> ' + fmt(pct) + '%');
+        } else if (m === 'percentOf') {
+            var res = (a / 100) * b;
+            mainEl.textContent = fmt(a) + '% of ' + fmt(b) + ' = ' + fmt(res);
+            subEl.textContent = 'Multiplier decimal: ' + fmt(a / 100);
+            steps.push('Step 1: Convert percentage to decimal -> ' + fmt(a) + ' / 100 = ' + fmt(a / 100));
+            steps.push('Step 2: Multiply by Base Y -> ' + fmt(a / 100) + ' * ' + fmt(b) + ' = ' + fmt(res));
+        } else if (m === 'discount') {
+            var saved = (a / 100) * b;
+            var sale = b - saved;
+            mainEl.textContent = 'Final Sale Price: ' + fmt(sale);
+            subEl.textContent = 'You Save: ' + fmt(saved) + ' (' + fmt(a) + '% off ' + fmt(b) + ')';
+            steps.push('Step 1: Discount amount -> (' + fmt(a) + ' / 100) * ' + fmt(b) + ' = ' + fmt(saved));
+            steps.push('Step 2: Subtract savings from list price -> ' + fmt(b) + ' - ' + fmt(saved) + ' = ' + fmt(sale));
+        } else if (m === 'reverseDiscount') {
+            var factor = 1 - (a / 100);
+            if (factor <= 0) {
+                mainEl.textContent = 'Discount rate cannot be 100% or higher for reverse calculation.';
+                subEl.textContent = '';
+                return;
+            }
+            var orig = b / factor;
+            mainEl.textContent = 'Original Price Before Discount: ' + fmt(orig);
+            subEl.textContent = 'Discount saved was ' + fmt(orig - b);
+            steps.push('Step 1: Remaining fraction paid -> 1 - (' + fmt(a) + ' / 100) = ' + fmt(factor));
+            steps.push('Step 2: Divide final sale price by ' + fmt(factor) + ' -> ' + fmt(b) + ' / ' + fmt(factor) + ' = ' + fmt(orig));
+        } else {
+            var taxFactor = 1 + (a / 100);
+            if (taxFactor === 0) {
+                mainEl.textContent = 'Denominator (1 + rate) cannot be 0.';
+                subEl.textContent = '';
+                return;
+            }
+            var basePrice = b / taxFactor;
+            mainEl.textContent = 'Pre-Tax / Base Value: ' + fmt(basePrice);
+            subEl.textContent = 'Tax / Markup included: ' + fmt(b - basePrice);
+            steps.push('Step 1: Gross multiplier -> 1 + (' + fmt(a) + ' / 100) = ' + fmt(taxFactor));
+            steps.push('Step 2: Divide total by multiplier -> ' + fmt(b) + ' / ' + fmt(taxFactor) + ' = ' + fmt(basePrice));
+        }
+
+        steps.forEach(function(s) {
+            var li = document.createElement('li');
+            li.textContent = s;
+            stepsEl.appendChild(li);
+        });
+    }
+
+    modeEl.addEventListener('change', function() { updateLabels(); solvePct(); });
+    document.getElementById('pctSolveBtn').addEventListener('click', solvePct);
+    document.getElementById('pctResetBtn').addEventListener('click', function() {
+        modeEl.value = 'change';
+        aEl.value = '120';
+        bEl.value = '150';
+        updateLabels();
+        solvePct();
+    });
+    updateLabels();
+    solvePct();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About CalcSolver — Quantitative Math, Fractions &amp; Statistics Suite</title>
+<meta name="description" content="Learn how CalcSolver runs fast, privacy-first percentage, fraction, statistics, number theory, and weighted GPA calculations locally in your browser.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://calcsolvernet.github.io/about/">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script>try { if (localStorage.getItem('cs_ui_dark_mode') === '1') document.documentElement.classList.add('dark-theme'); } catch(e) {}</script>
+</head>
+<body>
+<header class="cs-site-header">
+    <div class="cs-header-inner">
+        <a href="/" class="cs-brand-link"><span class="cs-brand-badge">fx</span><span>CalcSolver</span></a>
+        <nav class="cs-nav" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentages</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fractions</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Primes</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Blog</a>
+            <a href="/about/">About</a>
+            <button type="button" id="csThemeToggle" class="cs-theme-toggle-btn" aria-label="Toggle dark mode">🌙 Dark</button>
+        </nav>
+    </div>
+</header>
+<main class="cs-page-wrap">
+    <section class="cs-tool-page-hero">
+        <div class="cs-breadcrumb"><a href="/">Home</a> &rsaquo; About CalcSolver</div>
+        <span class="cs-eyebrow">Editorial &amp; Engineering Standards</span>
+        <h1>About CalcSolver — Transparent Browser-Based Quantitative Tools</h1>
+        <p>CalcSolver (calcsolvernet.github.io) is an open educational calculator suite built for students, teachers, analysts, and everyday shoppers who need fast, mathematically exact answers without logins, paywalls, or server-side tracking.</p>
+    </section>
+
+    <div class="cs-tool-card-shell">
+        <h2 style="margin-top:0;">How Every CalcSolver Formula Works</h2>
+        <p>Each calculator on this site executes deterministic JavaScript directly inside your browser tab. When you enter dataset values, fractions, discount percentages, integers for prime factorization, or weighted course credits, zero inputs leave your device.</p>
+        <ul class="cs-steps-list">
+            <li><strong>Step-by-Step Verification:</strong> Every solver displays intermediate algebraic steps alongside the final rounded number so you can double-check homework or business sheets instead of trusting a black box.</li>
+            <li><strong>Edge-Case Protection:</strong> Division by zero (such as 0% base values in percentage change, zero denominators in fractions, or n &lt; 2 datasets in sample standard deviation) is detected explicitly with clear guidance.</li>
+            <li><strong>Connected Ecosystem:</strong> CalcSolver partners directly with the expanded multi-category calculator directory at <a href="https://calcsolver.live/">calcsolver.live</a> — toggle <strong>Code Mode</strong> above the main scientific keypad or enter <code>0000</code> to jump straight to the full suite.</li>
+            <li><strong>Local-Only Storage:</strong> Dark/light preference, keypad color themes, and Ruled Scratchpad homework notes are kept strictly in browser <code>localStorage</code>.</li>
+        </ul>
+
+        <h3>What Is Included in This Edition</h3>
+        <p>This CalcSolver hub focuses on five core quantitative categories plus six full-length study guides:</p>
+        <ul>
+            <li><a href="/percentage-change-discount-calculator/">Percentage Change, Discount &amp; Reverse Percentage Calculator</a></li>
+            <li><a href="/fraction-decimal-ratio-calculator/">Fraction Arithmetic, Simplifier, Decimal &amp; Ratio Solver</a></li>
+            <li><a href="/statistics-mean-standard-deviation-calculator/">Statistics Mean, Median, Mode &amp; Standard Deviation Calculator</a></li>
+            <li><a href="/gcd-lcm-prime-factor-calculator/">GCD, LCM &amp; Prime Factorization Analyzer</a></li>
+            <li><a href="/gpa-grade-weighted-score-calculator/">Weighted Average &amp; 4.0 GPA Grade Calculator</a></li>
+            <li><a href="/blog/">Six Step-by-Step Quantitative &amp; STEM Study Guides</a></li>
+        </ul>
+        <p style="margin-bottom:0;">Need 40+ additional tools across matrix algebra, mortgages, trigonometry, and business margins? Visit <a href="https://calcsolver.live/">CalcSolver Live</a>.</p>
+    </div>
+</main>
+<footer class="cs-footer">
+    <div class="cs-footer-inner">
+        <div class="cs-footer-links">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentage Solver</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fraction &amp; Ratio</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics Lab</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Prime Factors</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Study Blog</a>
+            <a href="/about/">About</a>
+        </div>
+        <div class="cs-footer-copy">&copy; 2026 CalcSolver &middot; Connected with <a href="https://calcsolver.live/">calcsolver.live</a>.</div>
+    </div>
+</footer>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var btn = document.getElementById('csThemeToggle');
+    if (btn) {
+        btn.addEventListener('click', function() {
+            var isDark = document.documentElement.classList.toggle('dark-theme');
+            btn.textContent = isDark ? '☀️ Light' : '🌙 Dark';
+            try { localStorage.setItem('cs_ui_dark_mode', isDark ? '1' : '0'); } catch(e) {}
+        });
+        if (document.documentElement.classList.contains('dark-theme')) btn.textContent = '☀️ Light';
+    }
+});
+</script>
+</body>
+</html>

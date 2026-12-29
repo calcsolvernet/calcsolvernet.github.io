@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mean, Median, Mode &amp; Standard Deviation Step by Step — CalcSolver</title>
+<meta name="description" content="Learn how to compute arithmetic mean, median, mode, variance, and sample vs. population standard deviation with full hand-worked tables and outlier rules on CalcSolver.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://calcsolvernet.github.io/blog/mean-median-mode-standard-deviation-step-by-step/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mean, Median, Mode &amp; Standard Deviation Step by Step — CalcSolver">
+<meta property="og:description" content="Understand Bessel's n-1 correction, handle skewed outliers, and follow a full squared-deviation worked example.">
+<meta property="og:url" content="https://calcsolvernet.github.io/blog/mean-median-mode-standard-deviation-step-by-step/">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script>try { if (localStorage.getItem('cs_ui_dark_mode') === '1') document.documentElement.classList.add('dark-theme'); } catch(e) {}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Mean, Median, Mode & Standard Deviation Step by Step: Sample vs. Population Guide",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "author": { "@type": "Organization", "name": "CalcSolver" },
+  "publisher": { "@type": "Organization", "name": "CalcSolver" },
+  "mainEntityOfPage": "https://calcsolvernet.github.io/blog/mean-median-mode-standard-deviation-step-by-step/"
+}</script>
+</head>
+<body>
+<header class="cs-site-header">
+    <div class="cs-header-inner">
+        <a href="/" class="cs-brand-link"><span class="cs-brand-badge">fx</span><span>CalcSolver</span></a>
+        <nav class="cs-nav" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentages</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fractions</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Primes</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Blog</a>
+            <a href="/about/">About</a>
+            <button type="button" id="csThemeToggle" class="cs-theme-toggle-btn" aria-label="Toggle dark mode">🌙 Dark</button>
+        </nav>
+    </div>
+</header>
+
+<main class="cs-page-wrap">
+    <article class="cs-article-shell">
+        <div class="cs-breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Blog</a> &rsaquo; Mean, Median &amp; Standard Deviation</div>
+        <span class="cs-eyebrow">Descriptive Statistics</span>
+        <h1>Mean, Median, Mode &amp; Standard Deviation Step by Step: Sample vs. Population Guide</h1>
+        <p style="color:#64748b;font-size:0.9rem;">Published December 29, 2026 &middot; 7 min read &middot; CalcSolver Quantitative Desk</p>
+
+        <div class="cs-verdict-banner">
+            <strong>Quick Choice Rule:</strong> Report the <strong>Mean + Standard Deviation</strong> when data is symmetric without extreme spikes. Switch to the <strong>Median</strong> whenever a single billionaire salary or sensor glitch pulls the average away from typical observations.
+        </div>
+
+        <p>Summarizing numbers accurately requires both a measure of <strong>center</strong> (where typical values sit) and a measure of <strong>spread</strong> (how tightly values cluster around that center). Two classes can both average 75% on an exam — yet in one class everyone scored between 72% and 78%, while in the other half scored 50% and half scored 100%. Standard deviation captures that difference immediately.</p>
+
+        <h2>1. Mean, Median &amp; Mode: Which Center Fits Your Data?</h2>
+        <ul>
+            <li><strong>Arithmetic Mean (x&#772;):</strong> Sum all numbers and divide by total count <code>n</code>. Every outlier pulls the mean directly toward itself.</li>
+            <li><strong>Median:</strong> Sort numbers in ascending order and pick the middle item (or average the two middle items when <code>n</code> is even). Resistant to extreme outliers, making it the gold standard for housing prices and household income.</li>
+            <li><strong>Mode:</strong> The value occurring most often. Useful for shoe sizes, discrete survey ratings, and inventory planning; a dataset with all distinct observations has no mode.</li>
+        </ul>
+
+        <h2>2. Hand-Worked Standard Deviation Table (Dataset: 4, 8, 6, 5, 3, 2, 8, 9)</h2>
+        <p>First compute the mean: <code>(4 + 8 + 6 + 5 + 3 + 2 + 8 + 9) / 8 = 45 / 8 = 5.625</code>. Next, subtract <code>5.625</code> from every entry and square the deviation so positive and negative gaps never cancel out:</p>
+        <div class="cs-table-wrap">
+            <table class="cs-data-table">
+                <thead>
+                    <tr>
+                        <th>Value (x<sub>i</sub>)</th>
+                        <th>Deviation (x<sub>i</sub> &minus; 5.625)</th>
+                        <th>Squared Deviation (x<sub>i</sub> &minus; 5.625)&sup2;</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>2</td><td>&minus;3.625</td><td>13.140625</td></tr>
+                    <tr><td>3</td><td>&minus;2.625</td><td>6.890625</td></tr>
+                    <tr><td>4</td><td>&minus;1.625</td><td>2.640625</td></tr>
+                    <tr><td>5</td><td>&minus;0.625</td><td>0.390625</td></tr>
+                    <tr><td>6</td><td>+0.375</td><td>0.140625</td></tr>
+                    <tr><td>8</td><td>+2.375</td><td>5.640625</td></tr>
+                    <tr><td>8</td><td>+2.375</td><td>5.640625</td></tr>
+                    <tr><td>9</td><td>+3.375</td><td>11.390625</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>Adding the squared column yields Sum of Squares <code>SS = 45.875</code>:</p>
+        <ul>
+            <li><strong>Population Variance (&sigma;&sup2;):</strong> Divide by <code>n = 8</code> &rarr; <code>45.875 / 8 = 5.734375</code>. Taking square root gives Population SD <strong>&sigma; &approx; 2.3947</strong>.</li>
+            <li><strong>Sample Variance (s&sup2;):</strong> Divide by <code>n &minus; 1 = 7</code> &rarr; <code>45.875 / 7 = 6.553571</code>. Taking square root gives Sample SD <strong>s &approx; 2.5600</strong>.</li>
+        </ul>
+
+        <h2>3. Why Sample SD Divides by (n &minus; 1) Instead of n</h2>
+        <div class="cs-formula-banner">Sample Variance: s&sup2; = &Sigma;(x<sub>i</sub> &minus; x&#772;)&sup2; / (n &minus; 1) &nbsp;|&nbsp; Sample SD: s = sqrt(s&sup2;)</div>
+        <p>When you draw a small sample from a larger population, the sample's own average <code>x&#772;</code> sits closer to the sampled dots than the true unknown population mean <code>&mu;</code> does. Consequently, dividing by <code>n</code> systematically underestimates real population variance. Dividing by <code>n &minus; 1</code> (called <strong>Bessel's correction</strong>) corrects that downward bias because <code>n &minus; 1</code> reflects the true independent degrees of freedom.</p>
+
+        <h2>4. Frequent Statistics Errors to Watch For</h2>
+        <ul>
+            <li><strong>Forgetting the Square Root:</strong> Variance uses squared units (such as dollars&sup2; or cm&sup2;); always take <code>sqrt()</code> at the end so standard deviation shares the same unit as your original measurements.</li>
+            <li><strong>Sample SD on a Single Point:</strong> With <code>n = 1</code>, <code>n &minus; 1 = 0</code>, making sample SD mathematically undefined. You need at least two distinct or repeated observations to estimate sample spread.</li>
+        </ul>
+
+        <div class="cs-related-bar">
+            <a href="/statistics-mean-standard-deviation-calculator/">Run Any Dataset in Statistics Calculator &rarr;</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Compare with Weighted Average Tool</a>
+            <a href="/blog/weighted-average-gpa-cgpa-grading-scale-guide/">Read Weighted Average Guide</a>
+            <a href="https://calcsolver.live/">Explore Probability &amp; Variance on CalcSolver.live</a>
+        </div>
+    </article>
+</main>
+
+<footer class="cs-footer">
+    <div class="cs-footer-inner">
+        <div class="cs-footer-links">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentage Solver</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fraction &amp; Ratio</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics Lab</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Prime Factors</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Study Blog</a>
+            <a href="/about/">About</a>
+        </div>
+        <div class="cs-footer-copy">&copy; 2026 CalcSolver &middot; Explore all 46 calculators at <a href="https://calcsolver.live/">calcsolver.live</a>.</div>
+    </div>
+</footer>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var btn = document.getElementById('csThemeToggle');
+    if (btn) {
+        btn.addEventListener('click', function() {
+            var isDark = document.documentElement.classList.toggle('dark-theme');
+            btn.textContent = isDark ? '☀️ Light' : '🌙 Dark';
+            try { localStorage.setItem('cs_ui_dark_mode', isDark ? '1' : '0'); } catch(e) {}
+        });
+        if (document.documentElement.classList.contains('dark-theme')) btn.textContent = '☀️ Light';
+    }
+});
+</script>
+</body>
+</html>

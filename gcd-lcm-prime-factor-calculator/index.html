@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GCD, LCM &amp; Prime Factorization Calculator — CalcSolver</title>
+<meta name="description" content="Find Greatest Common Divisor (GCD) with Euclidean algorithm steps, Least Common Multiple (LCM), and full prime factor breakdown for up to three integers on CalcSolver.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://calcsolvernet.github.io/gcd-lcm-prime-factor-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GCD, LCM &amp; Prime Factorization Calculator — CalcSolver">
+<meta property="og:description" content="Euclidean GCD steps, LCM, coprime check, and prime factorization solver running locally in your browser.">
+<meta property="og:url" content="https://calcsolvernet.github.io/gcd-lcm-prime-factor-calculator/">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script>try { if (localStorage.getItem('cs_ui_dark_mode') === '1') document.documentElement.classList.add('dark-theme'); } catch(e) {}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "CalcSolver GCD, LCM & Prime Factorization Calculator",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "All",
+  "url": "https://calcsolvernet.github.io/gcd-lcm-prime-factor-calculator/",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}</script>
+</head>
+<body>
+<header class="cs-site-header">
+    <div class="cs-header-inner">
+        <a href="/" class="cs-brand-link"><span class="cs-brand-badge">fx</span><span>CalcSolver</span></a>
+        <nav class="cs-nav" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentages</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fractions</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Primes</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Blog</a>
+            <a href="/about/">About</a>
+            <button type="button" id="csThemeToggle" class="cs-theme-toggle-btn" aria-label="Toggle dark mode">🌙 Dark</button>
+        </nav>
+    </div>
+</header>
+
+<main class="cs-page-wrap">
+    <section class="cs-tool-page-hero">
+        <div class="cs-breadcrumb"><a href="/">Home</a> &rsaquo; GCD, LCM &amp; Prime Factorization</div>
+        <span class="cs-eyebrow">Number Theory &amp; Factoring</span>
+        <h1>GCD, LCM &amp; Prime Factorization Calculator</h1>
+        <p>Compute the Greatest Common Divisor (GCD / HCF), Least Common Multiple (LCM), prime factorization exponents, and coprime status for two or three positive integers with full Euclidean steps.</p>
+    </section>
+
+    <div class="cs-tool-card-shell">
+        <div class="cs-form-grid">
+            <div class="cs-field">
+                <label for="gcA">Integer A</label>
+                <input id="gcA" type="number" step="1" value="84">
+            </div>
+            <div class="cs-field">
+                <label for="gcB">Integer B</label>
+                <input id="gcB" type="number" step="1" value="126">
+            </div>
+            <div class="cs-field">
+                <label for="gcC">Integer C (Optional)</label>
+                <input id="gcC" type="number" step="1" placeholder="Leave blank for 2 numbers">
+            </div>
+        </div>
+        <div class="cs-btn-row">
+            <button type="button" class="cs-btn-calc" id="gcSolveBtn">Compute GCD, LCM &amp; Primes</button>
+            <button type="button" class="cs-btn-sec" id="gcResetBtn">Reset Sample</button>
+        </div>
+
+        <div id="gcOutput" class="cs-result-panel" aria-live="polite">
+            <div id="gcMain" style="font-size:1.25rem;font-weight:800;"></div>
+            <div id="gcSub" style="margin-top:0.35rem;color:#065f46;font-weight:600;"></div>
+            <ul id="gcSteps" class="cs-steps-list"></ul>
+        </div>
+    </div>
+
+    <div class="cs-article-box" style="margin-top:1.75rem;">
+        <h2>Euclidean Algorithm &amp; Prime Factor Method</h2>
+        <p><strong>GCD Identity:</strong> For any two positive integers <code>a</code> and <code>b</code>, the Euclidean identity holds: <code>GCD(a, b) = GCD(b, a mod b)</code> until the remainder reaches <code>0</code>. The last nonzero remainder is the Greatest Common Divisor.</p>
+        <p><strong>LCM Relationship:</strong> Once GCD is known, finding the Least Common Multiple takes one division and one multiplication: <code>LCM(a, b) = (a &times; b) / GCD(a, b)</code>. Extending to three integers simply chains <code>LCM(LCM(a, b), c)</code>.</p>
+        <p><strong>Coprime Integers:</strong> When <code>GCD = 1</code>, the numbers share no prime factors other than <code>1</code> and are called relatively prime (coprime), such as <code>14</code> and <code>15</code>.</p>
+        <div class="cs-related-bar">
+            <a href="/blog/prime-factorization-gcd-lcm-euclidean-algorithm/">Read Prime, GCD &amp; LCM Study Guide &rarr;</a>
+            <a href="/fraction-decimal-ratio-calculator/">Apply GCD to Simplify Fractions</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Open Statistics Calculator</a>
+            <a href="https://calcsolver.live/">More Algebra &amp; Number Tools on CalcSolver.live</a>
+        </div>
+    </div>
+</main>
+
+<footer class="cs-footer">
+    <div class="cs-footer-inner">
+        <div class="cs-footer-links">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentage Solver</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fraction &amp; Ratio</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics Lab</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Prime Factors</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Study Blog</a>
+            <a href="/about/">About</a>
+        </div>
+        <div class="cs-footer-copy">&copy; 2026 CalcSolver &middot; Explore all 46 tools at <a href="https://calcsolver.live/">calcsolver.live</a>.</div>
+    </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var btn = document.getElementById('csThemeToggle');
+    if (btn) {
+        btn.addEventListener('click', function() {
+            var isDark = document.documentElement.classList.toggle('dark-theme');
+            btn.textContent = isDark ? '☀️ Light' : '🌙 Dark';
+            try { localStorage.setItem('cs_ui_dark_mode', isDark ? '1' : '0'); } catch(e) {}
+        });
+        if (document.documentElement.classList.contains('dark-theme')) btn.textContent = '☀️ Light';
+    }
+
+    function gcdPair(x, y, trace) {
+        x = Math.abs(x); y = Math.abs(y);
+        while (y !== 0) {
+            var q = Math.floor(x / y);
+            var r = x % y;
+            if (trace) trace.push(x + ' = ' + y + ' * ' + q + ' + ' + r);
+            x = y; y = r;
+        }
+        return x;
+    }
+
+    function primeFactors(n) {
+        if (n <= 1) return n + ' (not prime/composite)';
+        var rem = n;
+        var map = {};
+        for (var p = 2; p * p <= rem; p++) {
+            while (rem % p === 0) {
+                map[p] = (map[p] || 0) + 1;
+                rem = rem / p;
+            }
+        }
+        if (rem > 1) map[rem] = (map[rem] || 0) + 1;
+        return Object.keys(map).map(function(k) {
+            return map[k] > 1 ? k + '^' + map[k] : k;
+        }).join(' * ');
+    }
+
+    function solveGcdLcm() {
+        var a = parseInt(document.getElementById('gcA').value, 10);
+        var b = parseInt(document.getElementById('gcB').value, 10);
+        var cRaw = document.getElementById('gcC').value.trim();
+        var outBox = document.getElementById('gcOutput');
+        var mainEl = document.getElementById('gcMain');
+        var subEl = document.getElementById('gcSub');
+        var stepsEl = document.getElementById('gcSteps');
+        stepsEl.innerHTML = '';
+        outBox.style.display = 'block';
+
+        if (isNaN(a) || isNaN(b) || a <= 0 || b <= 0) {
+            mainEl.textContent = 'Please enter positive integers (1 or greater) for A and B.';
+            subEl.textContent = '';
+            return;
+        }
+
+        var c = cRaw === '' ? null : parseInt(cRaw, 10);
+        if (c !== null && (isNaN(c) || c <= 0)) {
+            mainEl.textContent = 'Optional Integer C must be a positive integer (1 or greater).';
+            subEl.textContent = '';
+            return;
+        }
+
+        var trace1 = [];
+        var g = gcdPair(a, b, trace1);
+        var lcm = (a / g) * b;
+
+        if (c !== null) {
+            var trace2 = [];
+            g = gcdPair(g, c, trace2);
+            var gLcm = gcdPair(lcm, c, null);
+            lcm = (lcm / gLcm) * c;
+            trace1 = trace1.concat(['--- Chaining Integer C = ' + c + ' ---']).concat(trace2);
+        }
+
+        mainEl.textContent = 'GCD (HCF) = ' + g + '  |  LCM = ' + lcm;
+        subEl.textContent = (g === 1 ? 'Coprime (Relatively Prime)' : 'Shared Divisor Found (' + g + ')') + ' | Product: ' + (c === null ? a * b : a * b * c);
+
+        var items = [
+            'Prime Factors of ' + a + ': ' + primeFactors(a),
+            'Prime Factors of ' + b + ': ' + primeFactors(b)
+        ];
+        if (c !== null) items.push('Prime Factors of ' + c + ': ' + primeFactors(c));
+        items.push('Euclidean Division Trace: ' + trace1.join(' ; '));
+        items.push('LCM Verification: Computed using (x / GCD(x,y)) * y = ' + lcm);
+
+        items.forEach(function(s) {
+            var li = document.createElement('li'); li.textContent = s; stepsEl.appendChild(li);
+        });
+    }
+
+    document.getElementById('gcSolveBtn').addEventListener('click', solveGcdLcm);
+    document.getElementById('gcResetBtn').addEventListener('click', function() {
+        document.getElementById('gcA').value = 84;
+        document.getElementById('gcB').value = 126;
+        document.getElementById('gcC').value = '';
+        solveGcdLcm();
+    });
+    solveGcdLcm();
+});
+</script>
+</body>
+</html>

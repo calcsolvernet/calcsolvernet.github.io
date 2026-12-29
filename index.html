@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CalcSolver — Free Scientific Calculator, Percentages, Fractions &amp; Stats Hub</title>
+<meta name="description" content="CalcSolver is a free browser-based scientific calculator, percentage change solver, fraction & ratio reducer, standard deviation tool, GCD/LCM analyzer, and weighted GPA hub.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://calcsolvernet.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CalcSolver">
+<meta property="og:url" content="https://calcsolvernet.github.io/">
+<meta property="og:title" content="CalcSolver — Free Scientific Calculator, Percentages, Fractions &amp; Stats Hub">
+<meta property="og:description" content="CalcSolver delivers fast, browser-only scientific calculations, percentage reverse math, exact fraction arithmetic, sample standard deviation, prime factors, and study guides.">
+<meta property="og:image" content="https://calcsolvernet.github.io/assets/calculator-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CalcSolver — Free Scientific Calculator, Percentages, Fractions &amp; Stats Hub">
+<meta name="twitter:description" content="Free client-side scientific calculator, percentage solver, fraction reducer, descriptive statistics lab, GCD/LCM prime tool, and weighted GPA calculator.">
+<meta name="twitter:image" content="https://calcsolvernet.github.io/assets/calculator-preview.jpg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#10B981">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script>
+try { if (localStorage.getItem('cs_ui_dark_mode') === '1') document.documentElement.classList.add('dark-theme'); } catch(e) {}
+</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://calcsolvernet.github.io/#organization",
+      "name": "CalcSolver",
+      "url": "https://calcsolvernet.github.io/",
+      "sameAs": ["https://calcsolver.live/"],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://calcsolvernet.github.io/assets/calculator-preview.jpg",
+        "width": 800,
+        "height": 800
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://calcsolvernet.github.io/#website",
+      "name": "CalcSolver",
+      "url": "https://calcsolvernet.github.io/",
+      "publisher": { "@id": "https://calcsolvernet.github.io/#organization" },
+      "description": "Free client-side scientific calculator, percentage change & discount solver, fraction & ratio reducer, statistics standard deviation lab, GCD/LCM prime analyzer, and weighted GPA calculator."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "CalcSolver Quantitative & Scientific Calculator Suite",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "All",
+      "url": "https://calcsolvernet.github.io/",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is CalcSolver?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CalcSolver is a free, browser-based scientific calculator and quantitative math hub featuring step-by-step solvers for percentage change and reverse discounts, exact fraction arithmetic, descriptive statistics, Euclidean GCD/LCM prime factoring, and weighted 4.0 GPA grades, connected with the full 46-tool suite at calcsolver.live."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the Code Mode toggle on CalcSolver work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Switching Code Mode ON above the scientific keypad or entering 0000 redirects straight to our expanded 46-calculator portal at calcsolver.live, while all tools, scratchpad notes, and study guides here remain 100% open with zero registration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is reverse percentage different from subtracting a percentage twice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Adding 20% raises a $100 item to $120, whereas taking 20% off $120 reduces it by $24 down to $96. To recover the exact original price before tax or discount, CalcSolver divides by (1 + r) or (1 - r) rather than subtracting percentages directly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I use Sample (n - 1) or Population (n) Standard Deviation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use Sample Standard Deviation (s, divided by n - 1) whenever your numbers come from a subset of a larger population, such as 30 survey responses. Use Population Standard Deviation (sigma, divided by n) only when your dataset contains every single member of the entire group."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my numbers and scratchpad notes processed on a remote server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every expression and quantitative calculation runs locally inside your browser using JavaScript. Theme choices and Ruled Scratch Notes are saved strictly in your browser localStorage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I export or print my CalcSolver homework notes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Use the Ruled Scratch Notes bar beneath the scientific keypad to insert answers in one click, download a clean .txt file, or print/save an A4 PDF working sheet."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+<header class="cs-site-header">
+    <div class="cs-header-inner">
+        <a href="/" class="cs-brand-link" aria-label="CalcSolver Home">
+            <span class="cs-brand-badge">fx</span>
+            <span>CalcSolver</span>
+        </a>
+        <nav class="cs-nav" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentages</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fractions</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Primes</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Blog</a>
+            <a href="/about/">About</a>
+            <button type="button" id="csThemeToggle" class="cs-theme-toggle-btn" aria-label="Toggle dark mode">🌙 Dark</button>
+        </nav>
+    </div>
+</header>
+
+<main class="cs-wrapper">
+    <section class="cs-hero-section">
+        <div class="cs-container">
+            <div class="cs-hero-split">
+                <div class="cs-hero-intro-block">
+                    <span class="cs-section-badge">📊 Percentages, Fractions, Stats &amp; GPA</span>
+                    <h1 class="cs-hero-title">CalcSolver — Free Scientific Calculator, <span>Percentages &amp; Stats</span> Hub</h1>
+                    <p class="cs-hero-subtitle">
+                        <strong>CalcSolver</strong> equips students, analysts, and everyday shoppers with instant scientific math, percentage increase/reverse solvers, exact GCD fraction reduction, descriptive statistics, and weighted GPA tools — or flip <strong>Code Mode</strong> to jump directly to our full 46-tool suite at <a href="https://calcsolver.live/" style="color:var(--cs-primary-dark); font-weight:700; text-decoration:underline;">calcsolver.live</a>.
+                    </p>
+                    <div class="cs-cta-wrap">
+                        <a href="/percentage-change-discount-calculator/" class="cs-btn-main"><span>Percentage Solver →</span></a>
+                        <a href="/statistics-mean-standard-deviation-calculator/" class="cs-btn-outline"><span>Standard Deviation Lab</span></a>
+                        <a href="/blog/" class="cs-btn-outline"><span>📚 Study Guides (6)</span></a>
+                    </div>
+                </div>
+
+                <div class="cs-hero-trust-block">
+                    <div class="cs-hero-trust-strip">
+                        <div class="cs-stat-item"><span class="cs-stat-num">5 Solvers</span><span class="cs-stat-label">Percent, Fractions, Stats, GPA</span></div>
+                        <div class="cs-stat-item"><span class="cs-stat-num">6 Guides</span><span class="cs-stat-label">Deep Step-by-Step Math</span></div>
+                        <div class="cs-stat-item"><span class="cs-stat-num">7 Themes</span><span class="cs-stat-label">Classic, iOS, Minimal, Teal</span></div>
+                        <div class="cs-stat-item"><span class="cs-stat-num">0 Logs</span><span class="cs-stat-label">100% Browser Privacy</span></div>
+                    </div>
+                    <div class="cs-hero-quick-links">
+                        <span style="font-size:0.78rem; font-weight:700; color:var(--cs-slate-500); text-transform:uppercase;">Quick Launch:</span>
+                        <a href="/percentage-change-discount-calculator/" class="cs-quick-chip">% Change &amp; Reverse</a>
+                        <a href="/fraction-decimal-ratio-calculator/" class="cs-quick-chip">Fractions &amp; Ratios</a>
+                        <a href="/statistics-mean-standard-deviation-calculator/" class="cs-quick-chip">Mean &amp; Std Dev</a>
+                        <a href="/gcd-lcm-prime-factor-calculator/" class="cs-quick-chip">GCD, LCM &amp; Primes</a>
+                        <a href="/gpa-grade-weighted-score-calculator/" class="cs-quick-chip">Weighted 4.0 GPA</a>
+                    </div>
+                </div>
+
+                <div class="cs-hero-right" id="scientific-calculator">
+                    <div class="cs-theme-selector-bar">
+                        <button type="button" class="cs-theme-btn active" data-theme="theme-classic">
+                            <span class="cs-theme-dot" style="background:#CC7A29;"></span> Classic
+                        </button>
+                        <button type="button" class="cs-theme-btn" data-theme="theme-ios">
+                            <span class="cs-theme-dot" style="background:#FF9F0A;"></span> iOS
+                        </button>
+                        <button type="button" class="cs-theme-btn" data-theme="theme-android">
+                            <span class="cs-theme-dot" style="background:#10B981;"></span> Android
+                        </button>
+                        <button type="button" class="cs-theme-btn" data-theme="theme-minimal">
+                            <span class="cs-theme-dot" style="background:#4F46E5;"></span> Minimal
+                        </button>
+                        <button type="button" class="cs-theme-btn" data-theme="theme-pastel">
+                            <span class="cs-theme-dot" style="background:#F43F5E;"></span> Pastel
+                        </button>
+                        <button type="button" class="cs-theme-btn" data-theme="theme-teal">
+                            <span class="cs-theme-dot" style="background:#14B8A6;"></span> Teal
+                        </button>
+                        <button type="button" class="cs-theme-btn" data-theme="theme-scientific">
+                            <span class="cs-theme-dot" style="background:#2563EB;"></span> Scientific
+                        </button>
+                        <button type="button" class="cs-theme-btn" id="csCalcResetAll" title="Reset Calculator">
+                            ↺ Reset
+                        </button>
+                    </div>
+
+                    <div class="cs-calc-casing theme-classic" id="mainCalcCasing">
+                        <div class="calc-top-bar">
+                            <span class="calc-model-badge">CS-CM-0000</span>
+                            <label class="calc-code-mode-toggle" for="codeModeToggle">
+                                <span>Code Mode</span>
+                                <input type="checkbox" id="codeModeToggle" class="cs-toggle-checkbox">
+                                <span class="cs-toggle-track"></span>
+                            </label>
+                        </div>
+
+                        <div class="calc-lcd" id="calcLcd">
+                            <div class="cs-screen-expr" id="calcExpression"></div>
+                            <div class="cs-screen-res" id="calcResult">0</div>
+                        </div>
+
+                        <div class="calc-grid-sci">
+                            <button type="button" class="k-btn k-sci" data-action="fn" data-val="sin">sin</button>
+                            <button type="button" class="k-btn k-sci" data-action="fn" data-val="cos">cos</button>
+                            <button type="button" class="k-btn k-sci" data-action="fn" data-val="tan">tan</button>
+                            <button type="button" class="k-btn k-sci" data-action="fn" data-val="log">log</button>
+                            <button type="button" class="k-btn k-sci" data-action="fn" data-val="ln">ln</button>
+
+                            <button type="button" class="k-btn k-sci" data-action="fn" data-val="sqr">x²</button>
+                            <button type="button" class="k-btn k-sci" data-action="fn" data-val="cube">x³</button>
+                            <button type="button" class="k-btn k-sci" data-action="fn" data-val="sqrt">√</button>
+                            <button type="button" class="k-btn k-sci" data-action="const" data-val="pi">π</button>
+                            <button type="button" class="k-btn k-sci" data-action="const" data-val="e">e</button>
+                        </div>
+
+                        <div class="calc-grid-main">
+                            <button type="button" class="k-btn k-ac" data-action="clear">AC</button>
+                            <button type="button" class="k-btn k-del" data-action="backspace">&#9003;</button>
+                            <button type="button" class="k-btn k-num" data-action="paren" data-val="(">(</button>
+                            <button type="button" class="k-btn k-num" data-action="paren" data-val=")">)</button>
+                            <button type="button" class="k-btn k-op" data-action="percent">%</button>
+
+                            <button type="button" class="k-btn k-num" data-action="digit" data-val="7">7</button>
+                            <button type="button" class="k-btn k-num" data-action="digit" data-val="8">8</button>
+                            <button type="button" class="k-btn k-num" data-action="digit" data-val="9">9</button>
+                            <button type="button" class="k-btn k-op" data-action="op" data-val="÷">&divide;</button>
+                            <button type="button" class="k-btn k-op" data-action="op" data-val="×">&times;</button>
+
+                            <button type="button" class="k-btn k-num" data-action="digit" data-val="4">4</button>
+                            <button type="button" class="k-btn k-num" data-action="digit" data-val="5">5</button>
+                            <button type="button" class="k-btn k-num" data-action="digit" data-val="6">6</button>
+                            <button type="button" class="k-btn k-op" data-action="op" data-val="−">&minus;</button>
+                            <button type="button" class="k-btn k-op" data-action="op" data-val="+">+</button>
+
+                            <button type="button" class="k-btn k-num" data-action="digit" data-val="1">1</button>
+                            <button type="button" class="k-btn k-num" data-action="digit" data-val="2">2</button>
+                            <button type="button" class="k-btn k-num" data-action="digit" data-val="3">3</button>
+                            <button type="button" class="k-btn k-num" data-action="digit" data-val="0">0</button>
+                            <button type="button" class="k-btn k-num" data-action="decimal" data-val=".">.</button>
+
+                            <button type="button" class="k-btn k-eq" data-action="equals">=</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cs-device-badges">
+                <span class="cs-badge-pill">💻 Chromebook Ready</span>
+                <span class="cs-badge-pill">🛡️ Client-Side Execution</span>
+                <span class="cs-badge-pill">🎓 Grades 6-12 &amp; University</span>
+                <span class="cs-badge-pill">📥 No Install Required</span>
+                <span class="cs-badge-pill">⚡ Instant Proof Steps</span>
+                <span class="cs-badge-pill">🔒 Zero Server Tracking</span>
+            </div>
+
+            <details class="cs-accordion-guide">
+                <summary class="cs-guide-summary">
+                    <span>📖 How to Use the Scientific Calculator (Button &amp; Keyboard Reference)</span>
+                </summary>
+                <div class="cs-guide-body">
+                    <p style="font-size: 0.95rem; color: var(--cs-slate-600); margin-top: 10px;">Click any pill button below to load the sample expression directly into the CalcSolver scientific display above.</p>
+                    <table class="cs-guide-table">
+                        <thead>
+                            <tr>
+                                <th>Buttons</th>
+                                <th>Operation &amp; Usage</th>
+                                <th>Sample Expression</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <span class="cs-pill-btn" onclick="feedCalc('sin(30)')">sin</span>
+                                    <span class="cs-pill-btn" onclick="feedCalc('cos(60)')">cos</span>
+                                    <span class="cs-pill-btn" onclick="feedCalc('tan(45)')">tan</span>
+                                </td>
+                                <td>Trigonometric functions (degrees). Example: <code class="cs-code-inline">sin(30) = 0.5</code></td>
+                                <td><code class="cs-code-inline">sin(30)</code>, <code class="cs-code-inline">cos(60)</code></td>
+                            </tr>
+                            <tr>
+                                <td><span class="cs-pill-btn" onclick="feedCalc('log(1000)')">log</span></td>
+                                <td>Base-10 logarithm for decibels, pH, and orders of magnitude.</td>
+                                <td><code class="cs-code-inline">log(1000)</code> = 3</td>
+                            </tr>
+                            <tr>
+                                <td><span class="cs-pill-btn" onclick="feedCalc('ln(2.71828)')">ln</span></td>
+                                <td>Natural logarithm (base e) for exponential growth &amp; half-life checks.</td>
+                                <td><code class="cs-code-inline">ln(1)</code> = 0</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <span class="cs-pill-btn" onclick="feedCalc('(150-120)/120*100')">( )</span>
+                                    <span class="cs-pill-btn" onclick="feedCalc('sqrt(36.9524)')">√</span>
+                                </td>
+                                <td>Group percentage differences and take square roots of variance directly.</td>
+                                <td><code class="cs-code-inline">(150-120)/120*100</code></td>
+                            </tr>
+                            <tr>
+                                <td><span class="cs-pill-btn" data-insert="Code Mode">Code Mode</span></td>
+                                <td>Flip <strong>Code Mode</strong> ON or enter <code class="cs-code-inline">0000</code> to jump to all 46 calculators on <a href="https://calcsolver.live/">calcsolver.live</a>.</td>
+                                <td>Type <code class="cs-code-inline">0000</code> or toggle ON</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+
+            <div class="cs-scratchpad-wrap">
+                <div class="cs-scratchpad-header">
+                    <div class="cs-scratchpad-title">
+                        <span>📓 CalcSolver Ruled Scratch Notes &amp; Exam Working</span>
+                    </div>
+                    <div class="cs-scratchpad-actions">
+                        <button type="button" class="cs-sp-btn cs-sp-insert" id="spInsertAns">+ Insert Ans</button>
+                        <button type="button" class="cs-sp-btn" id="spUndo" title="Undo">↩ Undo</button>
+                        <button type="button" class="cs-sp-btn" id="spRedo" title="Redo">↪ Redo</button>
+                        <button type="button" class="cs-sp-btn" id="spCopy">📋 Copy</button>
+                        <button type="button" class="cs-sp-btn" id="spDownload">⬇ Save .txt</button>
+                        <button type="button" class="cs-sp-btn" id="spPrint">🖨️ Print PDF</button>
+                        <button type="button" class="cs-sp-btn cs-sp-clear" id="spClear">🗑 Clear</button>
+                    </div>
+                </div>
+                <textarea id="csNotebookText" class="cs-ruled-textarea" placeholder="Write percentage steps, dataset deviations, prime factor trees, or weighted course credits here..."></textarea>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. FIVE QUANTITATIVE SOLVERS -->
+    <section class="cs-section">
+        <div class="cs-container">
+            <div class="cs-section-header">
+                <span class="cs-section-badge">🧮 Dedicated Quantitative Solvers</span>
+                <h2 class="cs-section-title">Five High-Precision Calculators Built Into CalcSolver</h2>
+                <p class="cs-section-sub">Each CalcSolver tool isolates a distinct math workflow with step-by-step intermediate algebra, explicit zero-guard protection, and zero server uploads.</p>
+            </div>
+
+            <div class="cs-tools-grid">
+                <a href="/percentage-change-discount-calculator/" class="cs-tool-card">
+                    <div class="cs-tool-icon">%</div>
+                    <div class="cs-tool-title">Percentage Change &amp; Reverse %</div>
+                    <div class="cs-tool-desc">Calculate growth/drop %, sale discounts, X% of Y, and original pre-tax or pre-discount prices without markup errors.</div>
+                    <span class="cs-tool-badge">5 Modes + Steps →</span>
+                </a>
+                <a href="/fraction-decimal-ratio-calculator/" class="cs-tool-card">
+                    <div class="cs-tool-icon">¾</div>
+                    <div class="cs-tool-title">Fraction, Decimal &amp; Ratio Solver</div>
+                    <div class="cs-tool-desc">Add, subtract, multiply, and divide two fractions with automatic GCD simplification, mixed numbers, and a:b = c:x ratios.</div>
+                    <span class="cs-tool-badge">Exact GCD Reduce →</span>
+                </a>
+                <a href="/statistics-mean-standard-deviation-calculator/" class="cs-tool-card">
+                    <div class="cs-tool-icon">σ</div>
+                    <div class="cs-tool-title">Mean, Median &amp; Std Deviation</div>
+                    <div class="cs-tool-desc">Compute mean, median, mode, range, sum of squares, and both sample (n-1) and population (n) variance &amp; SD.</div>
+                    <span class="cs-tool-badge">Dataset Lab →</span>
+                </a>
+                <a href="/gcd-lcm-prime-factor-calculator/" class="cs-tool-card">
+                    <div class="cs-tool-icon">pⁿ</div>
+                    <div class="cs-tool-title">GCD, LCM &amp; Prime Factorization</div>
+                    <div class="cs-tool-desc">Run Euclidean division traces, check coprime integers, and decompose 2 or 3 integers into prime exponent form.</div>
+                    <span class="cs-tool-badge">Euclidean Steps →</span>
+                </a>
+                <a href="/gpa-grade-weighted-score-calculator/" class="cs-tool-card">
+                    <div class="cs-tool-icon">🎓</div>
+                    <div class="cs-tool-title">Weighted Average &amp; 4.0 GPA</div>
+                    <div class="cs-tool-desc">Weight multiple courses, exams, or portfolio items by credit hours to calculate exact weighted percent and 4.0 GPA.</div>
+                    <span class="cs-tool-badge">Credit Weighted →</span>
+                </a>
+                <a href="https://calcsolver.live/" class="cs-tool-card">
+                    <div class="cs-tool-icon">🚀</div>
+                    <div class="cs-tool-title">All 46 Tools on CalcSolver.live</div>
+                    <div class="cs-tool-desc">Need quadratic formulas, matrix eigenvalues, loan amortization, or ROI calculators? Jump directly to the full portal.</div>
+                    <span class="cs-tool-badge">Main Portal →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. DEEP STUDY GUIDES -->
+    <section class="cs-section cs-section-alt">
+        <div class="cs-container">
+            <div class="cs-section-header">
+                <span class="cs-section-badge">📚 In-Depth Study Blog</span>
+                <h2 class="cs-section-title">Six Step-by-Step Math &amp; Statistics Guides</h2>
+                <p class="cs-section-sub">Practical explanations written around real exam traps, business margin checks, and scientific rounding rules — complete with worked calculations.</p>
+            </div>
+
+            <div class="cs-blog-grid">
+                <a href="/blog/percentage-increase-decrease-reverse-formula-guide/" class="cs-blog-card">
+                    <span class="cs-blog-tag">Percentages</span>
+                    <h3>Percentage Change, Discount Stacking &amp; Reverse % Math</h3>
+                    <p>Why "+20% then -20%" leaves you at 96% instead of 100%, how to recover pre-GST prices, and worked pricing examples.</p>
+                    <span class="cs-blog-readmore">Read Full Guide →</span>
+                </a>
+                <a href="/blog/fraction-to-decimal-repeating-simplification-guide/" class="cs-blog-tag-card cs-blog-card">
+                    <span class="cs-blog-tag">Fractions &amp; Ratios</span>
+                    <h3>Fractions, Repeating Decimals &amp; Simplification Rules</h3>
+                    <p>Why 1/7 repeats while 1/8 terminates, how prime factors 2 and 5 control decimals, and how to turn 0.3636... into a reduced fraction.</p>
+                    <span class="cs-blog-readmore">Read Full Guide →</span>
+                </a>
+                <a href="/blog/mean-median-mode-standard-deviation-step-by-step/" class="cs-blog-card">
+                    <span class="cs-blog-tag">Statistics</span>
+                    <h3>Sample vs. Population Standard Deviation Explained</h3>
+                    <p>Master Bessel's n-1 correction, handle outliers with median vs. mean, and verify every deviation column by hand.</p>
+                    <span class="cs-blog-readmore">Read Full Guide →</span>
+                </a>
+                <a href="/blog/weighted-average-gpa-cgpa-grading-scale-guide/" class="cs-blog-card">
+                    <span class="cs-blog-tag">Academic Grading</span>
+                    <h3>Weighted Averages, Semester GPA &amp; Final Exam Targets</h3>
+                    <p>Why syllabus weights beat simple averages, how 4.0 GPA converts credit hours, and how to solve what score you need on a final.</p>
+                    <span class="cs-blog-readmore">Read Full Guide →</span>
+                </a>
+                <a href="/blog/prime-factorization-gcd-lcm-euclidean-algorithm/" class="cs-blog-card">
+                    <span class="cs-blog-tag">Number Theory</span>
+                    <h3>Prime Trees, Euclidean GCD &amp; LCM Identity</h3>
+                    <p>Skip slow trial division using Euclid's remainder loop, avoid integer overflow with (a / GCD) * b, and spot coprime pairs.</p>
+                    <span class="cs-blog-readmore">Read Full Guide →</span>
+                </a>
+                <a href="/blog/scientific-notation-significant-figures-rounding-rules/" class="cs-blog-card">
+                    <span class="cs-blog-tag">STEM Precision</span>
+                    <h3>Scientific Notation, Sig Figs &amp; Rounding Rules</h3>
+                    <p>Count leading vs. trailing zeros correctly, apply multiplication vs. addition precision rules, and prevent mid-step rounding drift.</p>
+                    <span class="cs-blog-readmore">Read Full Guide →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. QUICK FORMULA REFERENCE MATRIX -->
+    <section class="cs-section">
+        <div class="cs-container">
+            <div class="cs-section-header">
+                <span class="cs-section-badge">📐 Formula Reference Sheet</span>
+                <h2 class="cs-section-title">Eight Core Quantitative Formulas Checked by CalcSolver</h2>
+                <p class="cs-section-sub">Verify textbook derivations and exam cheat sheets against exact algebraic definitions.</p>
+            </div>
+            <div class="cs-table-wrap">
+                <table class="cs-data-table">
+                    <thead>
+                        <tr>
+                            <th>Topic</th>
+                            <th>Exact Formula</th>
+                            <th>What Each Symbol Means</th>
+                            <th>Interactive Tool</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Percentage Change</strong></td>
+                            <td><code>((New &minus; Old) / |Old|) &times; 100</code></td>
+                            <td>Directional growth (+) or decline (&minus;) from Old baseline</td>
+                            <td><a href="/percentage-change-discount-calculator/">% Change Solver</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Reverse Discount Price</strong></td>
+                            <td><code>Original = Sale / (1 &minus; d)</code></td>
+                            <td><code>d</code> = decimal discount rate (e.g. 0.25 for 25% off)</td>
+                            <td><a href="/percentage-change-discount-calculator/">Reverse % Mode</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Fraction Addition</strong></td>
+                            <td><code>(ad + bc) / (bd)</code></td>
+                            <td>Divide numerator &amp; denominator by <code>GCD</code> afterward</td>
+                            <td><a href="/fraction-decimal-ratio-calculator/">Fraction Solver</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Proportion Ratio</strong></td>
+                            <td><code>x = (b &times; c) / a</code></td>
+                            <td>Solves unknown <code>x</code> in <code>a : b = c : x</code></td>
+                            <td><a href="/fraction-decimal-ratio-calculator/">Ratio Mode</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sample Std Deviation</strong></td>
+                            <td><code>s = sqrt(&Sigma;(x<sub>i</sub> &minus; x&#772;)&sup2; / (n &minus; 1))</code></td>
+                            <td>Bessel's correction for sample datasets (<code>n &ge; 2</code>)</td>
+                            <td><a href="/statistics-mean-standard-deviation-calculator/">Statistics Lab</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Euclidean GCD</strong></td>
+                            <td><code>GCD(a, b) = GCD(b, a mod b)</code></td>
+                            <td>Terminates when remainder hits <code>0</code></td>
+                            <td><a href="/gcd-lcm-prime-factor-calculator/">GCD Analyzer</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>LCM Identity</strong></td>
+                            <td><code>LCM(a, b) = (a / GCD(a, b)) &times; b</code></td>
+                            <td>Dividing before multiplying prevents large overflow</td>
+                            <td><a href="/gcd-lcm-prime-factor-calculator/">LCM Calculator</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Weighted Mean / GPA</strong></td>
+                            <td><code>x&#772;<sub>w</sub> = &Sigma;(w<sub>i</sub> &middot; x<sub>i</sub>) / &Sigma;w<sub>i</sub></code></td>
+                            <td><code>w<sub>i</sub></code> = course credits or syllabus weight</td>
+                            <td><a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. INTERACTIVE WORKED EXAMPLES -->
+    <section class="cs-section cs-section-alt">
+        <div class="cs-container">
+            <div class="cs-section-header">
+                <span class="cs-section-badge">🧪 Test Live on Scientific Keypad</span>
+                <h2 class="cs-section-title">Six Interactive Worked Examples</h2>
+                <p class="cs-section-sub">Click any <strong>Try on Calculator ↑</strong> button below to load the expression into the live scientific LCD at the top of the page.</p>
+            </div>
+            <div class="cs-examples-grid">
+                <div class="cs-example-card">
+                    <h3>1. Retail Price Rise Percentage</h3>
+                    <div class="cs-ex-problem">Software rises from $80 to $104. Compute the exact % increase.</div>
+                    <div class="cs-ex-solution">Step: ((104 - 80) / 80) * 100 = +30%</div>
+                    <button type="button" class="cs-ex-try-btn" data-calc="(104-80)/80*100">Try on Calculator ↑</button>
+                </div>
+                <div class="cs-example-card">
+                    <h3>2. Reverse Pre-Tax Subtotal</h3>
+                    <div class="cs-ex-problem">Invoice total is $590 including 18% GST/VAT. Find pre-tax base.</div>
+                    <div class="cs-ex-solution">Step: 590 / 1.18 = 500</div>
+                    <button type="button" class="cs-ex-try-btn" data-calc="590/1.18">Try on Calculator ↑</button>
+                </div>
+                <div class="cs-example-card">
+                    <h3>3. Repeating Fraction to Percent</h3>
+                    <div class="cs-ex-problem">Convert 7/12 into a percentage rounded to 4 decimals.</div>
+                    <div class="cs-ex-solution">Step: (7 / 12) * 100 = 58.3333%</div>
+                    <button type="button" class="cs-ex-try-btn" data-calc="7/12*100">Try on Calculator ↑</button>
+                </div>
+                <div class="cs-example-card">
+                    <h3>4. Sample Standard Deviation Check</h3>
+                    <div class="cs-ex-problem">Given sample variance s² = 36.9524, evaluate sample SD s.</div>
+                    <div class="cs-ex-solution">Step: sqrt(36.9524) = 6.0788</div>
+                    <button type="button" class="cs-ex-try-btn" data-calc="sqrt(36.9524)">Try on Calculator ↑</button>
+                </div>
+                <div class="cs-example-card">
+                    <h3>5. Weighted Course Final Average</h3>
+                    <div class="cs-ex-problem">Homework 90 (20%), Midterm 82 (30%), Final 88 (50%).</div>
+                    <div class="cs-ex-solution">Step: (90*0.2)+(82*0.3)+(88*0.5) = 86.6%</div>
+                    <button type="button" class="cs-ex-try-btn" data-calc="90*0.2+82*0.3+88*0.5">Try on Calculator ↑</button>
+                </div>
+                <div class="cs-example-card">
+                    <h3>6. Orders of Magnitude via Log₁₀</h3>
+                    <div class="cs-ex-problem">Evaluate base-10 log ratio for 10,000 intensity units.</div>
+                    <div class="cs-ex-solution">Step: log(10000) = 4</div>
+                    <button type="button" class="cs-ex-try-btn" data-calc="log(10000)">Try on Calculator ↑</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. WHY CALCSOLVER COMPARISON -->
+    <section class="cs-section">
+        <div class="cs-container">
+            <div class="cs-section-header">
+                <span class="cs-section-badge">⚖️ Transparent Comparison</span>
+                <h2 class="cs-section-title">CalcSolver vs. Generic Single-Box Calculators</h2>
+                <p class="cs-section-sub">Built to help learners catch arithmetic traps instead of hiding formulas behind paywalls.</p>
+            </div>
+            <div class="cs-table-wrap">
+                <table class="cs-data-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>CalcSolver (This Hub + CalcSolver.live)</th>
+                            <th>Typical Web Calculators</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Step-by-Step Traces</strong></td>
+                            <td>Full Euclidean divisions, GCD reductions, and squared deviation sums shown</td>
+                            <td>Outputs a single unverified decimal</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sample vs. Population SD</strong></td>
+                            <td>Displays both <code>s</code> (n-1) and <code>&sigma;</code> (n) side-by-side</td>
+                            <td>Often ambiguous or hides denominator</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Edge-Case Validation</strong></td>
+                            <td>Explicit alerts on 0 denominators, n &lt; 2 samples, or negative prime checks</td>
+                            <td>Shows <code>NaN</code> or <code>Infinity</code> silently</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Data Privacy</strong></td>
+                            <td>100% browser JavaScript execution; zero input logging</td>
+                            <td>Sends forms to remote servers</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FAQ ACCORDION -->
+    <section class="cs-section cs-section-alt">
+        <div class="cs-container" style="max-width:860px;">
+            <div class="cs-section-header">
+                <span class="cs-section-badge">❓ Frequently Asked Questions</span>
+                <h2 class="cs-section-title">Common Questions About CalcSolver</h2>
+            </div>
+
+            <div class="cs-faq-list">
+                <details class="cs-faq-item" open>
+                    <summary class="cs-faq-q">What is CalcSolver?</summary>
+                    <div class="cs-faq-a">CalcSolver is a free, browser-based scientific calculator and quantitative math hub featuring step-by-step solvers for percentage change and reverse discounts, exact fraction arithmetic, descriptive statistics, Euclidean GCD/LCM prime factoring, and weighted 4.0 GPA grades, connected with the full 46-tool suite at <a href="https://calcsolver.live/">calcsolver.live</a>.</div>
+                </details>
+                <details class="cs-faq-item">
+                    <summary class="cs-faq-q">How does the Code Mode toggle on CalcSolver work?</summary>
+                    <div class="cs-faq-a">Switching <strong>Code Mode</strong> ON above the scientific keypad or entering <code>0000</code> redirects straight to our expanded 46-calculator portal at <a href="https://calcsolver.live/">calcsolver.live</a>, while all tools, scratchpad notes, and study guides here remain 100% open with zero registration.</div>
+                </details>
+                <details class="cs-faq-item">
+                    <summary class="cs-faq-q">Why is reverse percentage different from subtracting a percentage twice?</summary>
+                    <div class="cs-faq-a">Adding 20% raises a $100 item to $120, whereas taking 20% off $120 reduces it by $24 down to $96. To recover the exact original price before tax or discount, CalcSolver divides by <code>(1 + r)</code> or <code>(1 - r)</code> rather than subtracting percentages directly.</div>
+                </details>
+                <details class="cs-faq-item">
+                    <summary class="cs-faq-q">Should I use Sample (n - 1) or Population (n) Standard Deviation?</summary>
+                    <div class="cs-faq-a">Use Sample Standard Deviation (<code>s</code>, divided by <code>n - 1</code>) whenever your numbers come from a subset of a larger population, such as 30 survey responses. Use Population Standard Deviation (<code>&sigma;</code>, divided by <code>n</code>) only when your dataset contains every single member of the entire group.</div>
+                </details>
+                <details class="cs-faq-item">
+                    <summary class="cs-faq-q">Are my numbers and scratchpad notes processed on a remote server?</summary>
+                    <div class="cs-faq-a">No. Every expression and quantitative calculation runs locally inside your browser using JavaScript. Theme choices and Ruled Scratch Notes are saved strictly in your browser <code>localStorage</code>.</div>
+                </details>
+                <details class="cs-faq-item">
+                    <summary class="cs-faq-q">Can I export or print my CalcSolver homework notes?</summary>
+                    <div class="cs-faq-a">Yes. Use the Ruled Scratch Notes bar beneath the scientific keypad to insert answers in one click, download a clean <code>.txt</code> file, or print/save an A4 PDF working sheet.</div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. ECOSYSTEM CTA -->
+    <section class="cs-section">
+        <div class="cs-container">
+            <div class="cs-tool-card-shell" style="text-align:center;">
+                <span class="cs-section-badge">🌐 Full Multi-Category Hub</span>
+                <h2 style="margin-top:0.5rem;">Need Algebra, Mortgages, ROI, or Matrix Calculators Too?</h2>
+                <p style="max-width:680px;margin:0.5rem auto 1.25rem;">Visit the primary <a href="https://calcsolver.live/" style="font-weight:700;text-decoration:underline;">CalcSolver.live</a> portal anytime — or flip the <strong>Code Mode</strong> switch on the scientific calculator above — to access all 46 interactive math, finance, and science tools.</p>
+                <div class="cs-btn-row" style="justify-content:center;">
+                    <a href="https://calcsolver.live/" class="cs-btn-main" style="text-decoration:none;">Explore CalcSolver.live →</a>
+                    <a href="/blog/" class="cs-btn-outline" style="text-decoration:none;">Read All 6 Study Guides</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="cs-footer">
+    <div class="cs-footer-inner">
+        <div class="cs-footer-links">
+            <a href="/">Home</a>
+            <a href="/percentage-change-discount-calculator/">Percentage Solver</a>
+            <a href="/fraction-decimal-ratio-calculator/">Fraction &amp; Ratio</a>
+            <a href="/statistics-mean-standard-deviation-calculator/">Statistics Lab</a>
+            <a href="/gcd-lcm-prime-factor-calculator/">GCD &amp; Prime Factors</a>
+            <a href="/gpa-grade-weighted-score-calculator/">Weighted GPA</a>
+            <a href="/blog/">Study Blog</a>
+            <a href="/about/">About</a>
+        </div>
+        <div class="cs-footer-copy">&copy; 2026 CalcSolver &middot; Built for transparent quantitative learning &middot; Connected with <a href="https://calcsolver.live/">calcsolver.live</a>.</div>
+    </div>
+</footer>
+
+<script src="/assets/hero-calc.js" defer></script>
+</body>
+</html>
